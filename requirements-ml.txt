@@ -1,0 +1,5 @@
+-r requirements.txt
+# Install a hardware-compatible PyTorch build before these ML dependencies.
+torch
+torch-geometric
+trimesh

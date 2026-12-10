@@ -1,0 +1,116 @@
+{
+  "source_inventory": {
+    ".json": {
+      "count": 221,
+      "bytes": 591636
+    },
+    ".md": {
+      "count": 77,
+      "bytes": 244405
+    },
+    ".py": {
+      "count": 312,
+      "bytes": 1604670
+    },
+    ".csv": {
+      "count": 767,
+      "bytes": 294606499
+    },
+    ".png": {
+      "count": 582,
+      "bytes": 200224789
+    },
+    ".log": {
+      "count": 4,
+      "bytes": 87206
+    },
+    ".ply": {
+      "count": 36237,
+      "bytes": 7463281739
+    },
+    ".txt": {
+      "count": 10,
+      "bytes": 190
+    },
+    ".npz": {
+      "count": 1002,
+      "bytes": 412509705
+    },
+    ".h5": {
+      "count": 36,
+      "bytes": 4114599432
+    },
+    ".gz": {
+      "count": 22,
+      "bytes": 4177393
+    },
+    ".pt": {
+      "count": 59,
+      "bytes": 43065415
+    },
+    ".zip": {
+      "count": 3,
+      "bytes": 14831895
+    }
+  },
+  "copied_files": 366,
+  "python_files": 311,
+  "syntax_errors": [],
+  "import_roots": [
+    "MDAnalysis",
+    "PIL",
+    "argparse",
+    "check_results",
+    "collections",
+    "concurrent",
+    "csv",
+    "datetime",
+    "finish_run",
+    "full_run",
+    "gzip",
+    "h5py",
+    "hashlib",
+    "itertools",
+    "json",
+    "main",
+    "math",
+    "matplotlib",
+    "models",
+    "mpl_toolkits",
+    "numpy",
+    "os",
+    "pathlib",
+    "platform",
+    "plot_results",
+    "repair",
+    "review_surface_core",
+    "scipy",
+    "shutil",
+    "subprocess",
+    "sys",
+    "time",
+    "torch",
+    "torch_geometric",
+    "trial_report",
+    "trimesh",
+    "utils",
+    "visualization",
+    "zipper"
+  ],
+  "validation": "Static syntax and copy integrity only; analyses and training have not been executed.",
+  "copy_integrity": {
+    "checked": 366,
+    "all_sha256_match": true
+  },
+  "bilayer_synthetic_checks": {
+    "environment": "feast-gpu",
+    "known_inner_outer_labels": true,
+    "periodic_translation_invariance": true,
+    "rigid_rotation_invariance": true,
+    "discordant_lipids_retained_as_uncertain": true
+  },
+  "credential_pattern_scan": {
+    "matched_paths": [],
+    "scope": "Common private-key, GitHub-token and AWS-access-key patterns in selected files only; not an exhaustive security review."
+  }
+}

@@ -1,0 +1,2198 @@
+[
+  {
+    "source": "README.md",
+    "destination": "docs/original-overview.md",
+    "bytes": 705,
+    "sha256": "bcaab07ce4ba4e2253c71633c63c48863e47e50d8754a4634d1c4729f7d7fac8"
+  },
+  {
+    "source": "Bilayer details/check_results.py",
+    "destination": "research/Bilayer details/check_results.py",
+    "bytes": 4219,
+    "sha256": "d1a37f6aec312279fae544f35d010b5e73771640895e07dc583609abc369b1ac"
+  },
+  {
+    "source": "Bilayer details/check_source_counts.py",
+    "destination": "research/Bilayer details/check_source_counts.py",
+    "bytes": 935,
+    "sha256": "8f672aee2b85a56ed8bc81c87ec1b3287c79db4896845401af17b240993ab754"
+  },
+  {
+    "source": "Bilayer details/main.py",
+    "destination": "research/Bilayer details/main.py",
+    "bytes": 1130,
+    "sha256": "1f97c24f490b43795c8fe6a8e09ebbe0d88718572a543ad33df01734bee3bdc5"
+  },
+  {
+    "source": "Bilayer details/README.md",
+    "destination": "research/Bilayer details/README.md",
+    "bytes": 3577,
+    "sha256": "f8c08260c21b9592e515ebff2dcff190eb32fb3e81d537e2ab2502fcb2c5ca95"
+  },
+  {
+    "source": "Bilayer details/visualization.py",
+    "destination": "research/Bilayer details/visualization.py",
+    "bytes": 2176,
+    "sha256": "e9110c200f174a847a3b42ed6586494159dde46a852ee34137d9c09cb13d0ee6"
+  },
+  {
+    "source": "Bilayer with hole/README.md",
+    "destination": "research/Bilayer with hole/README.md",
+    "bytes": 5768,
+    "sha256": "710380c0159467f553ef54f790bf2641cd08a002640217a63a378be1ebe7a801"
+  },
+  {
+    "source": "Direction-Aware Leaflet Study/check_core_review.py",
+    "destination": "research/Direction-Aware Leaflet Study/check_core_review.py",
+    "bytes": 2478,
+    "sha256": "5c1a7e0dc1dc0110dcd98e77aa29b1766457af7d6196f9b7eec734d6687a6aa1"
+  },
+  {
+    "source": "Direction-Aware Leaflet Study/check_reference_graph.py",
+    "destination": "research/Direction-Aware Leaflet Study/check_reference_graph.py",
+    "bytes": 2050,
+    "sha256": "8417d65d776ec1de34c78e1e93e7d800890c546e1efc99d52af9075187f6b3ba"
+  },
+  {
+    "source": "Direction-Aware Leaflet Study/check_results.py",
+    "destination": "research/Direction-Aware Leaflet Study/check_results.py",
+    "bytes": 5430,
+    "sha256": "ed10eb2f70ef83d22bac684b7f95d32b5f774612173d08356d08bfbf7469bf31"
+  },
+  {
+    "source": "Direction-Aware Leaflet Study/main.py",
+    "destination": "research/Direction-Aware Leaflet Study/main.py",
+    "bytes": 755,
+    "sha256": "174c63788e8b0e7be8bc3f12a300759a20a80b661330ef9e2c79808489613ed5"
+  },
+  {
+    "source": "Direction-Aware Leaflet Study/README.md",
+    "destination": "research/Direction-Aware Leaflet Study/README.md",
+    "bytes": 6430,
+    "sha256": "08feb16b340872e9cfead256c010371490e3995d6e4e13510306d8e14ac0200c"
+  },
+  {
+    "source": "Direction-Aware Leaflet Study/review_surface_core.py",
+    "destination": "research/Direction-Aware Leaflet Study/review_surface_core.py",
+    "bytes": 7819,
+    "sha256": "674c85929fc79a336b271b562b6e7bc1a1a1c3cae82bdf52b90d37c368a8b94c"
+  },
+  {
+    "source": "Direction-Aware Leaflet Study/summarize_conclusion.py",
+    "destination": "research/Direction-Aware Leaflet Study/summarize_conclusion.py",
+    "bytes": 3852,
+    "sha256": "439eb039decf5aa3cc4986be0735f9386ae22f0f27ca7766023e6d90fec7283c"
+  },
+  {
+    "source": "Direction-Aware Leaflet Study/visualization.py",
+    "destination": "research/Direction-Aware Leaflet Study/visualization.py",
+    "bytes": 3062,
+    "sha256": "395549c2381790278f72bd90daaffceff55de60901f147f18bd1b242290b5cf3"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 100 Epochs/export_results.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 100 Epochs/export_results.py",
+    "bytes": 1196,
+    "sha256": "4837d2710594722826fe4527c5a75acd48da25e3bd0dca2bc6b709a655e64850"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 100 Epochs/main.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 100 Epochs/main.py",
+    "bytes": 8344,
+    "sha256": "9e0221e9f5ebbd6a13a725d2519581ca54094c99444c92edf6a6cf81cff8a713"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 100 Epochs/plot_results.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 100 Epochs/plot_results.py",
+    "bytes": 21857,
+    "sha256": "45de3409fd5e5189fbae6d2296b324a9a2cb53f58f3ecea63b9aa03af87ef4e5"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 100 Epochs/prepare_targets.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 100 Epochs/prepare_targets.py",
+    "bytes": 3139,
+    "sha256": "3f5695b1038b94a6c385e407d94f0632a2a861a3aa9ae2e96b26e7a6f684156b"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 100 Epochs/RESULTS.md",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 100 Epochs/RESULTS.md",
+    "bytes": 5504,
+    "sha256": "594f578f8c71cb6e7cdd5d01dff14fea380ca13860e7f46f3f87045c1f06063c"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 1000 Epochs/100_vs_1000_EPOCHS.md",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 1000 Epochs/100_vs_1000_EPOCHS.md",
+    "bytes": 1746,
+    "sha256": "19fb5afe610154f2051d6345500949c9d83e18c57604002e53815a2a8edf8750"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 1000 Epochs/compare_epoch_budgets.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 1000 Epochs/compare_epoch_budgets.py",
+    "bytes": 5613,
+    "sha256": "56e2d8c534e00683ca130bb061df5dff5833f8d7b7892d3ebf2b4c508de51fd2"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 1000 Epochs/export_results.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 1000 Epochs/export_results.py",
+    "bytes": 1196,
+    "sha256": "4837d2710594722826fe4527c5a75acd48da25e3bd0dca2bc6b709a655e64850"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 1000 Epochs/main.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 1000 Epochs/main.py",
+    "bytes": 8344,
+    "sha256": "9e0221e9f5ebbd6a13a725d2519581ca54094c99444c92edf6a6cf81cff8a713"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 1000 Epochs/plot_results.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 1000 Epochs/plot_results.py",
+    "bytes": 22011,
+    "sha256": "bcfd4a62d140e2ab6c3b4337004ad765c7bede615bf920749b3e7878b6de0810"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 1000 Epochs/prepare_targets.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 1000 Epochs/prepare_targets.py",
+    "bytes": 3139,
+    "sha256": "3f5695b1038b94a6c385e407d94f0632a2a861a3aa9ae2e96b26e7a6f684156b"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 1000 Epochs/RESULTS.md",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 1000 Epochs/RESULTS.md",
+    "bytes": 5628,
+    "sha256": "4802d082f4f540c00aa0b90e27369affb1791ff1cb8dcae2872ed5425672742c"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/compare_epoch_budgets.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/compare_epoch_budgets.py",
+    "bytes": 5453,
+    "sha256": "e502ca7d99706d132a4aa014226cfa6166ae91b587f9f1eb0fdf1e94c142bcdd"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/EPOCH_COMPARISON.md",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/EPOCH_COMPARISON.md",
+    "bytes": 2027,
+    "sha256": "e90d59af2e438c653c8b56c532ca7dde50ba293805b1b3bcba936db467aedea8"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/export_results.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/export_results.py",
+    "bytes": 1196,
+    "sha256": "4837d2710594722826fe4527c5a75acd48da25e3bd0dca2bc6b709a655e64850"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/main.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/main.py",
+    "bytes": 8344,
+    "sha256": "9e0221e9f5ebbd6a13a725d2519581ca54094c99444c92edf6a6cf81cff8a713"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/plot_results.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/plot_results.py",
+    "bytes": 22582,
+    "sha256": "d18134654f9edd2ccf649c336dc2f924099a7a649f428845258a057452f5efe4"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/prepare_targets.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/prepare_targets.py",
+    "bytes": 3139,
+    "sha256": "3f5695b1038b94a6c385e407d94f0632a2a861a3aa9ae2e96b26e7a6f684156b"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/RESULTS.md",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/RESULTS.md",
+    "bytes": 5953,
+    "sha256": "d58002297ec2f4910774a78ed278be3552557079f561d593bb8abf3fb208e6a9"
+  },
+  {
+    "source": "FeaStNet Energy Pooling Comparison - Step 6.4 Holdout/compare_pooling.py",
+    "destination": "research/FeaStNet Energy Pooling Comparison - Step 6.4 Holdout/compare_pooling.py",
+    "bytes": 18484,
+    "sha256": "caf797897ce8e9e4d53e1094a226877b9315fc63d664932fd5d267a1853d9008"
+  },
+  {
+    "source": "FeaStNet Energy Pooling Comparison - Step 6.4 Holdout/evaluate_final.py",
+    "destination": "research/FeaStNet Energy Pooling Comparison - Step 6.4 Holdout/evaluate_final.py",
+    "bytes": 1884,
+    "sha256": "34c497dc792c438b21032f9f60c242eec211c976e3592fc682438835cdd8e480"
+  },
+  {
+    "source": "FeaStNet Energy Pooling Comparison - Step 6.4 Holdout/main.py",
+    "destination": "research/FeaStNet Energy Pooling Comparison - Step 6.4 Holdout/main.py",
+    "bytes": 8559,
+    "sha256": "c23cea700e24b1574b6b6b4ee19b775c28d6a02beee0634ada67be4c11625b81"
+  },
+  {
+    "source": "FeaStNet Energy Pooling Comparison - Step 6.4 Holdout/RESULTS.md",
+    "destination": "research/FeaStNet Energy Pooling Comparison - Step 6.4 Holdout/RESULTS.md",
+    "bytes": 4282,
+    "sha256": "737ac3c2c48fe7e9d92d747573ecb0caf90ec085b9e9df5e90b7a190c0485295"
+  },
+  {
+    "source": "Fixed Leaflet Labels from Step 6.0/main.py",
+    "destination": "research/Fixed Leaflet Labels from Step 6.0/main.py",
+    "bytes": 7103,
+    "sha256": "92550d5670e19d31df482fa4f53ecbb8ca21b22bf99ae15cc7a9649ff282ad0e"
+  },
+  {
+    "source": "Fixed Leaflet Labels from Step 6.0/README.md",
+    "destination": "research/Fixed Leaflet Labels from Step 6.0/README.md",
+    "bytes": 1960,
+    "sha256": "44209a2df46974b978ab68389df0802e18c1c724e6fa8d6eaf4437a0b5f4b897"
+  },
+  {
+    "source": "Leaflet Assignment Review/check_results.py",
+    "destination": "research/Leaflet Assignment Review/check_results.py",
+    "bytes": 5556,
+    "sha256": "cc6aff6fc41fa17c5987292379d7444a1bbe2812a46d4eabbfd653b95a7c5113"
+  },
+  {
+    "source": "Leaflet Assignment Review/main.py",
+    "destination": "research/Leaflet Assignment Review/main.py",
+    "bytes": 855,
+    "sha256": "8d03afe399c7cd8faee1630201b506a0bbe6f6dd0161db408a5878b1c5a6ce60"
+  },
+  {
+    "source": "Leaflet Assignment Review/README.md",
+    "destination": "research/Leaflet Assignment Review/README.md",
+    "bytes": 4012,
+    "sha256": "de0cf5097974ab0f9797e47a53bc894a9c9e8926b6ab54b498cf56bd08857604"
+  },
+  {
+    "source": "Leaflet Assignment Review/visualization.py",
+    "destination": "research/Leaflet Assignment Review/visualization.py",
+    "bytes": 877,
+    "sha256": "27f182098153c6748469280608ee28d6f161299e03a30495d6076d0089f0dcd9"
+  },
+  {
+    "source": "Leaflet Surface Validation/check_results.py",
+    "destination": "research/Leaflet Surface Validation/check_results.py",
+    "bytes": 4954,
+    "sha256": "2218c01105e4b8a70c0aef1ca161b8343c12e05e2c7413b63ece1d02cde4dd74"
+  },
+  {
+    "source": "Leaflet Surface Validation/main.py",
+    "destination": "research/Leaflet Surface Validation/main.py",
+    "bytes": 1225,
+    "sha256": "1b3ec83dc6c5379e38a67173c155080d99b5a8e8ce12158efea43fc66fb40901"
+  },
+  {
+    "source": "Leaflet Surface Validation/README.md",
+    "destination": "research/Leaflet Surface Validation/README.md",
+    "bytes": 5361,
+    "sha256": "1de08926470b1232bdbadfca9874c2e4fc3cbc625199f2994ef110c7952b8f65"
+  },
+  {
+    "source": "Leaflet Surface Validation/summarize_findings.py",
+    "destination": "research/Leaflet Surface Validation/summarize_findings.py",
+    "bytes": 4902,
+    "sha256": "98705a8cb9440da3eeb46cdbf2b204aa81370f41fab623be074d9773942794fc"
+  },
+  {
+    "source": "Leaflet Surface Validation/visualization.py",
+    "destination": "research/Leaflet Surface Validation/visualization.py",
+    "bytes": 4820,
+    "sha256": "fca769f782a073b20e2dcac1dbdab8a90461c705d5043fe3cf5606a244067858"
+  },
+  {
+    "source": "Radius Analysis From Step 6.2 Frame 50/check_results.py",
+    "destination": "research/Radius Analysis From Step 6.2 Frame 50/check_results.py",
+    "bytes": 5994,
+    "sha256": "fdf072379dac6931ec4311c8becdcac26da7b6ee035586d8ecdd4cd9a04ed869"
+  },
+  {
+    "source": "Radius Analysis From Step 6.2 Frame 50/main.py",
+    "destination": "research/Radius Analysis From Step 6.2 Frame 50/main.py",
+    "bytes": 979,
+    "sha256": "ad5b79c1a855426832467b5bbda6cf852e05b9a741c751e512984d9a7d94359e"
+  },
+  {
+    "source": "Radius Analysis From Step 6.2 Frame 50/plot_frame.py",
+    "destination": "research/Radius Analysis From Step 6.2 Frame 50/plot_frame.py",
+    "bytes": 2011,
+    "sha256": "cf7f310b597f4de3ee75588946884fb732260ab771ac53a167c2dc9521ff97eb"
+  },
+  {
+    "source": "Radius Analysis From Step 6.2 Frame 50/README.md",
+    "destination": "research/Radius Analysis From Step 6.2 Frame 50/README.md",
+    "bytes": 5389,
+    "sha256": "6bba1c578d3adc55b191cce19581f14dd97a1d896aa2c696944d71a8701a4bd3"
+  },
+  {
+    "source": "Radius Analysis From Step 6.2 Frame 50/summarize_results.py",
+    "destination": "research/Radius Analysis From Step 6.2 Frame 50/summarize_results.py",
+    "bytes": 4746,
+    "sha256": "41da537feb4c45ea4b4eb5e84d2f64a7faaf4631d5392c0ec0e689b5970d8f61"
+  },
+  {
+    "source": "Radius Analysis From Step 6.2 Frame 50/visualization.py",
+    "destination": "research/Radius Analysis From Step 6.2 Frame 50/visualization.py",
+    "bytes": 3472,
+    "sha256": "4137d8f56a123a6caf87e06133b3443596664b391b51e37b827638164bafa176"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/check_results.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/check_results.py",
+    "bytes": 2115,
+    "sha256": "fee3dc7b8c93cc17e1e91829455d6ba4a617c344dbb458e318848c7e14e98d40"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/main.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/main.py",
+    "bytes": 7327,
+    "sha256": "d8850ceb692877d6bc8a2290d16b5bc497b7c7e7330a8aa81fa393935df13af3"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/README.md",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/README.md",
+    "bytes": 827,
+    "sha256": "c20c6d80f99665b8b2816e193be055ff098d5d243b7ff93bfb3963eb7a885aaa"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/visualization.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/visualization.py",
+    "bytes": 2306,
+    "sha256": "fe8acaacbdfe2c500eec7ccbb2873361bb7010db575ebdf333837adec20a157e"
+  },
+  {
+    "source": "Separate Leaflet Meshes and Quality Checks/export_frame.py",
+    "destination": "research/Separate Leaflet Meshes and Quality Checks/export_frame.py",
+    "bytes": 758,
+    "sha256": "0e3cce18236fd86bde1e25b5dfc9184beeb84f22cd3f022e1dab7d3daf7e61ed"
+  },
+  {
+    "source": "Separate Leaflet Meshes and Quality Checks/main.py",
+    "destination": "research/Separate Leaflet Meshes and Quality Checks/main.py",
+    "bytes": 1325,
+    "sha256": "9a1dc56406ae2860968a50899978c61d4a10b2e0269db972a3958e1e5944d961"
+  },
+  {
+    "source": "Separate Leaflet Meshes and Quality Checks/README.md",
+    "destination": "research/Separate Leaflet Meshes and Quality Checks/README.md",
+    "bytes": 4756,
+    "sha256": "0f03341773787682730243b1a3a460dd5f0246f93a55d28434b589567e4219cd"
+  },
+  {
+    "source": "Separate Leaflet Meshes and Quality Checks/verify_run.py",
+    "destination": "research/Separate Leaflet Meshes and Quality Checks/verify_run.py",
+    "bytes": 6881,
+    "sha256": "5cc7bc003533aea7787474475dedc1d6924d64b6589baae96b88dc472feb9fd5"
+  },
+  {
+    "source": "Separate Leaflet Meshes and Quality Checks/visualization.py",
+    "destination": "research/Separate Leaflet Meshes and Quality Checks/visualization.py",
+    "bytes": 2861,
+    "sha256": "892fbb3cf2e65cd5ef0798ba55ec27c775d5d3856f66c1d9c069107673762c8c"
+  },
+  {
+    "source": "Step 6.2 Visual Comparison - 10 Frames/check_results.py",
+    "destination": "research/Step 6.2 Visual Comparison - 10 Frames/check_results.py",
+    "bytes": 2676,
+    "sha256": "d87ae46c917be65015f2a8101affdf940d5cb8b62a2682cccf534302cd50c3cf"
+  },
+  {
+    "source": "Step 6.2 Visual Comparison - 10 Frames/main.py",
+    "destination": "research/Step 6.2 Visual Comparison - 10 Frames/main.py",
+    "bytes": 14157,
+    "sha256": "0d1b3dbd0d6062713da5c2ba995ebd89991cfcd2fd0390509f6108778811f315"
+  },
+  {
+    "source": "Step 6.2 Visual Comparison - 10 Frames/README.md",
+    "destination": "research/Step 6.2 Visual Comparison - 10 Frames/README.md",
+    "bytes": 3391,
+    "sha256": "aab66406db3994345432bfac4bec764d1642ad07dbde0f0a416a7f25496c204b"
+  },
+  {
+    "source": "Step 6.2 Visual Comparison - 10 Frames/visualization.py",
+    "destination": "research/Step 6.2 Visual Comparison - 10 Frames/visualization.py",
+    "bytes": 8899,
+    "sha256": "ada9deb1b15d76841875af6a155e8484241e50efd976fc8cb0449679487023df"
+  },
+  {
+    "source": "Temporal Leaflet Membership and Staying Probabilities/check_results.py",
+    "destination": "research/Temporal Leaflet Membership and Staying Probabilities/check_results.py",
+    "bytes": 6862,
+    "sha256": "c86f7e8eb6703d5f2bcdcf9dbffeb7d1ec6785324f6853cb406f4abf86b047d6"
+  },
+  {
+    "source": "Temporal Leaflet Membership and Staying Probabilities/export_lipid.py",
+    "destination": "research/Temporal Leaflet Membership and Staying Probabilities/export_lipid.py",
+    "bytes": 1849,
+    "sha256": "31b6a5802f8d222fa2e8800a81831ae430e8515cb4ccab3914e7637fccbba853"
+  },
+  {
+    "source": "Temporal Leaflet Membership and Staying Probabilities/main.py",
+    "destination": "research/Temporal Leaflet Membership and Staying Probabilities/main.py",
+    "bytes": 1009,
+    "sha256": "86ac1f6f94dfc4719622b79e28009efeeef70c998e5c87e09dc5f0d63181ba5f"
+  },
+  {
+    "source": "Temporal Leaflet Membership and Staying Probabilities/README.md",
+    "destination": "research/Temporal Leaflet Membership and Staying Probabilities/README.md",
+    "bytes": 7135,
+    "sha256": "cddda4f288dfaa90385aef0a39d2f3e8c47fc537bd5c738aebe2db5998c6f6cd"
+  },
+  {
+    "source": "Temporal Leaflet Membership and Staying Probabilities/visualization.py",
+    "destination": "research/Temporal Leaflet Membership and Staying Probabilities/visualization.py",
+    "bytes": 4054,
+    "sha256": "7d6305b9da29370e1af52e9af7f20d74d7a064207e14a7243296685b09619bd0"
+  },
+  {
+    "source": "Two_Part_Vesicle/main.py",
+    "destination": "research/Two_Part_Vesicle/main.py",
+    "bytes": 10088,
+    "sha256": "ab9ef9be9faaa44ffa6e109cdb5cbedabf39bc68ad01ddb898453db68e1f1efe"
+  },
+  {
+    "source": "Two_Part_Vesicle/README.md",
+    "destination": "research/Two_Part_Vesicle/README.md",
+    "bytes": 2980,
+    "sha256": "2c65d9b72f7857257c738d3f065da4accc5d9b973d1dbb94555906e78c7ba527"
+  },
+  {
+    "source": "Vesicle Center and Radius Study/check_results.py",
+    "destination": "research/Vesicle Center and Radius Study/check_results.py",
+    "bytes": 4450,
+    "sha256": "a548bf0c243388030e408ee52ad266add9a783fd0fac0693ca74d51bef17be17"
+  },
+  {
+    "source": "Vesicle Center and Radius Study/main.py",
+    "destination": "research/Vesicle Center and Radius Study/main.py",
+    "bytes": 569,
+    "sha256": "8b6ddefbb50110b0d2a198cfeced844b72ac39171dc3853497770f6c30dbd920"
+  },
+  {
+    "source": "Vesicle Center and Radius Study/README.md",
+    "destination": "research/Vesicle Center and Radius Study/README.md",
+    "bytes": 5227,
+    "sha256": "e7c3984cbdcc322a0bee2ec8a8622a20ccc838f42247a2f4e70737bf7251fadf"
+  },
+  {
+    "source": "Vesicle Center and Radius Study/summarize_findings.py",
+    "destination": "research/Vesicle Center and Radius Study/summarize_findings.py",
+    "bytes": 7067,
+    "sha256": "627485de05b89cdec71a5517384e32205b9dc2b722534494705fe8c83c704230"
+  },
+  {
+    "source": "Vesicle Center and Radius Study/visualization.py",
+    "destination": "research/Vesicle Center and Radius Study/visualization.py",
+    "bytes": 3071,
+    "sha256": "d9b1fd59cecb1e0c01332aa7099ccfb202f744297f6b0847e249504889ef6edc"
+  },
+  {
+    "source": "Vesicle Center and Radius Study/utils/analysis.py",
+    "destination": "research/Vesicle Center and Radius Study/utils/analysis.py",
+    "bytes": 14538,
+    "sha256": "3cc61d20dad77d1895310af6302b5a1e78efdd08b0f258c7ed0eae8417bcf627"
+  },
+  {
+    "source": "Vesicle Center and Radius Study/utils/dataset.py",
+    "destination": "research/Vesicle Center and Radius Study/utils/dataset.py",
+    "bytes": 2121,
+    "sha256": "dad2d089be732d83bb3f5a924d9901d224deac8257587b67c1c35f385889f96e"
+  },
+  {
+    "source": "Vesicle Center and Radius Study/utils/geometry.py",
+    "destination": "research/Vesicle Center and Radius Study/utils/geometry.py",
+    "bytes": 4462,
+    "sha256": "830c48f00ddd7ef01c9cfe4ec0a9c973fee902d2189f679a90a616a168f5269f"
+  },
+  {
+    "source": "Vesicle Center and Radius Study/utils/radius.py",
+    "destination": "research/Vesicle Center and Radius Study/utils/radius.py",
+    "bytes": 4890,
+    "sha256": "6299b3fdb7d65a23093df250da3c271115b7c8074c2d4e3ea51e62f7fb3853f0"
+  },
+  {
+    "source": "Vesicle Center and Radius Study/utils/samples.py",
+    "destination": "research/Vesicle Center and Radius Study/utils/samples.py",
+    "bytes": 5246,
+    "sha256": "f82899cc436d8b9d3fc01063ff467bf4aabcedfc39ffdc860124911a89a5ecb6"
+  },
+  {
+    "source": "Vesicle Center and Radius Study/utils/__init__.py",
+    "destination": "research/Vesicle Center and Radius Study/utils/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source": "Temporal Leaflet Membership and Staying Probabilities/utils/analysis.py",
+    "destination": "research/Temporal Leaflet Membership and Staying Probabilities/utils/analysis.py",
+    "bytes": 21595,
+    "sha256": "4ebb9d08f2b9380377f62f8512465fed1f78a305894d929b00323a6a59b0d129"
+  },
+  {
+    "source": "Temporal Leaflet Membership and Staying Probabilities/utils/cohort.py",
+    "destination": "research/Temporal Leaflet Membership and Staying Probabilities/utils/cohort.py",
+    "bytes": 1363,
+    "sha256": "b88b862ed76f8b1d8b77216676c7cd7dcaf3a00a98296f648e11b396e25f19a2"
+  },
+  {
+    "source": "Temporal Leaflet Membership and Staying Probabilities/utils/local.py",
+    "destination": "research/Temporal Leaflet Membership and Staying Probabilities/utils/local.py",
+    "bytes": 1455,
+    "sha256": "6dd954284ee915789cf11a68a429bc2da1f5c425755198952d53c05cd75848ec"
+  },
+  {
+    "source": "Temporal Leaflet Membership and Staying Probabilities/utils/model.py",
+    "destination": "research/Temporal Leaflet Membership and Staying Probabilities/utils/model.py",
+    "bytes": 2441,
+    "sha256": "daef67e66c7dce31d082cb586444598021b3a1e042553d4783a212a8b014dbb6"
+  },
+  {
+    "source": "Temporal Leaflet Membership and Staying Probabilities/utils/temporal.py",
+    "destination": "research/Temporal Leaflet Membership and Staying Probabilities/utils/temporal.py",
+    "bytes": 7087,
+    "sha256": "000b56728a66f233f2c5e2d62afa2e89554714675475f952569c491b21d74b26"
+  },
+  {
+    "source": "Temporal Leaflet Membership and Staying Probabilities/utils/__init__.py",
+    "destination": "research/Temporal Leaflet Membership and Staying Probabilities/utils/__init__.py",
+    "bytes": 1,
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "source": "Step 6.2 Visual Comparison - 10 Frames/utils/dataset.py",
+    "destination": "research/Step 6.2 Visual Comparison - 10 Frames/utils/dataset.py",
+    "bytes": 2121,
+    "sha256": "dad2d089be732d83bb3f5a924d9901d224deac8257587b67c1c35f385889f96e"
+  },
+  {
+    "source": "Step 6.2 Visual Comparison - 10 Frames/utils/geometry.py",
+    "destination": "research/Step 6.2 Visual Comparison - 10 Frames/utils/geometry.py",
+    "bytes": 4462,
+    "sha256": "830c48f00ddd7ef01c9cfe4ec0a9c973fee902d2189f679a90a616a168f5269f"
+  },
+  {
+    "source": "Step 6.2 Visual Comparison - 10 Frames/utils/radius.py",
+    "destination": "research/Step 6.2 Visual Comparison - 10 Frames/utils/radius.py",
+    "bytes": 4890,
+    "sha256": "6299b3fdb7d65a23093df250da3c271115b7c8074c2d4e3ea51e62f7fb3853f0"
+  },
+  {
+    "source": "Step 6.2 Visual Comparison - 10 Frames/utils/__init__.py",
+    "destination": "research/Step 6.2 Visual Comparison - 10 Frames/utils/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source": "Separate Leaflet Meshes and Quality Checks/utils/dataset.py",
+    "destination": "research/Separate Leaflet Meshes and Quality Checks/utils/dataset.py",
+    "bytes": 2121,
+    "sha256": "dad2d089be732d83bb3f5a924d9901d224deac8257587b67c1c35f385889f96e"
+  },
+  {
+    "source": "Separate Leaflet Meshes and Quality Checks/utils/geometry.py",
+    "destination": "research/Separate Leaflet Meshes and Quality Checks/utils/geometry.py",
+    "bytes": 4462,
+    "sha256": "830c48f00ddd7ef01c9cfe4ec0a9c973fee902d2189f679a90a616a168f5269f"
+  },
+  {
+    "source": "Separate Leaflet Meshes and Quality Checks/utils/mesh.py",
+    "destination": "research/Separate Leaflet Meshes and Quality Checks/utils/mesh.py",
+    "bytes": 8505,
+    "sha256": "e4f4259096f88a8618e8ffa5faf072abc030cce6a6ce44d9ad30dcca11eb9c2c"
+  },
+  {
+    "source": "Separate Leaflet Meshes and Quality Checks/utils/pipeline.py",
+    "destination": "research/Separate Leaflet Meshes and Quality Checks/utils/pipeline.py",
+    "bytes": 10928,
+    "sha256": "598a94b3ddb6c8bf087ccf8f8064c239706846bb79e1f199bcecb37e45851ba8"
+  },
+  {
+    "source": "Separate Leaflet Meshes and Quality Checks/utils/review.py",
+    "destination": "research/Separate Leaflet Meshes and Quality Checks/utils/review.py",
+    "bytes": 4270,
+    "sha256": "8a47a5d44e71967d208d375d0babf105adb252031a7c2fece0abc9baf0abdc2c"
+  },
+  {
+    "source": "Separate Leaflet Meshes and Quality Checks/utils/__init__.py",
+    "destination": "research/Separate Leaflet Meshes and Quality Checks/utils/__init__.py",
+    "bytes": 70,
+    "sha256": "e26a98fc1e3037396ae0d5bb88f74fdf1b77b4a49ce25f948f1a77a797a5a6c1"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.3_equilibration/check_results.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.3_equilibration/check_results.py",
+    "bytes": 2115,
+    "sha256": "fee3dc7b8c93cc17e1e91829455d6ba4a617c344dbb458e318848c7e14e98d40"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.3_equilibration/main.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.3_equilibration/main.py",
+    "bytes": 7327,
+    "sha256": "d8850ceb692877d6bc8a2290d16b5bc497b7c7e7330a8aa81fa393935df13af3"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.3_equilibration/README.md",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.3_equilibration/README.md",
+    "bytes": 2355,
+    "sha256": "b303fcb392d78258729256c5c7dd8ab48118e849d6439cf936bffea0b3033635"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.3_equilibration/visualization.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.3_equilibration/visualization.py",
+    "bytes": 2306,
+    "sha256": "fe8acaacbdfe2c500eec7ccbb2873361bb7010db575ebdf333837adec20a157e"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.4_equilibration/check_results.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.4_equilibration/check_results.py",
+    "bytes": 2115,
+    "sha256": "fee3dc7b8c93cc17e1e91829455d6ba4a617c344dbb458e318848c7e14e98d40"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.4_equilibration/main.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.4_equilibration/main.py",
+    "bytes": 7327,
+    "sha256": "d8850ceb692877d6bc8a2290d16b5bc497b7c7e7330a8aa81fa393935df13af3"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.4_equilibration/README.md",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.4_equilibration/README.md",
+    "bytes": 2355,
+    "sha256": "b303fcb392d78258729256c5c7dd8ab48118e849d6439cf936bffea0b3033635"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.4_equilibration/visualization.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.4_equilibration/visualization.py",
+    "bytes": 2306,
+    "sha256": "fe8acaacbdfe2c500eec7ccbb2873361bb7010db575ebdf333837adec20a157e"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.5_equilibration/check_results.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.5_equilibration/check_results.py",
+    "bytes": 2115,
+    "sha256": "fee3dc7b8c93cc17e1e91829455d6ba4a617c344dbb458e318848c7e14e98d40"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.5_equilibration/main.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.5_equilibration/main.py",
+    "bytes": 7327,
+    "sha256": "d8850ceb692877d6bc8a2290d16b5bc497b7c7e7330a8aa81fa393935df13af3"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.5_equilibration/README.md",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.5_equilibration/README.md",
+    "bytes": 2355,
+    "sha256": "b303fcb392d78258729256c5c7dd8ab48118e849d6439cf936bffea0b3033635"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.5_equilibration/visualization.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.5_equilibration/visualization.py",
+    "bytes": 2306,
+    "sha256": "fe8acaacbdfe2c500eec7ccbb2873361bb7010db575ebdf333837adec20a157e"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.6_equilibration/check_results.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.6_equilibration/check_results.py",
+    "bytes": 2115,
+    "sha256": "fee3dc7b8c93cc17e1e91829455d6ba4a617c344dbb458e318848c7e14e98d40"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.6_equilibration/main.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.6_equilibration/main.py",
+    "bytes": 7327,
+    "sha256": "d8850ceb692877d6bc8a2290d16b5bc497b7c7e7330a8aa81fa393935df13af3"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.6_equilibration/README.md",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.6_equilibration/README.md",
+    "bytes": 2355,
+    "sha256": "b303fcb392d78258729256c5c7dd8ab48118e849d6439cf936bffea0b3033635"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.6_equilibration/visualization.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.6_equilibration/visualization.py",
+    "bytes": 2306,
+    "sha256": "fe8acaacbdfe2c500eec7ccbb2873361bb7010db575ebdf333837adec20a157e"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production/check_results.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production/check_results.py",
+    "bytes": 2115,
+    "sha256": "fee3dc7b8c93cc17e1e91829455d6ba4a617c344dbb458e318848c7e14e98d40"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production/main.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production/main.py",
+    "bytes": 7327,
+    "sha256": "d8850ceb692877d6bc8a2290d16b5bc497b7c7e7330a8aa81fa393935df13af3"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production/README.md",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production/README.md",
+    "bytes": 2355,
+    "sha256": "b303fcb392d78258729256c5c7dd8ab48118e849d6439cf936bffea0b3033635"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production/visualization.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production/visualization.py",
+    "bytes": 2306,
+    "sha256": "fe8acaacbdfe2c500eec7ccbb2873361bb7010db575ebdf333837adec20a157e"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun/check_results.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun/check_results.py",
+    "bytes": 2115,
+    "sha256": "fee3dc7b8c93cc17e1e91829455d6ba4a617c344dbb458e318848c7e14e98d40"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun/main.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun/main.py",
+    "bytes": 7327,
+    "sha256": "d8850ceb692877d6bc8a2290d16b5bc497b7c7e7330a8aa81fa393935df13af3"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun/README.md",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun/README.md",
+    "bytes": 2355,
+    "sha256": "b303fcb392d78258729256c5c7dd8ab48118e849d6439cf936bffea0b3033635"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun/visualization.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun/visualization.py",
+    "bytes": 2306,
+    "sha256": "fe8acaacbdfe2c500eec7ccbb2873361bb7010db575ebdf333837adec20a157e"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_3rd/check_results.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_3rd/check_results.py",
+    "bytes": 2115,
+    "sha256": "fee3dc7b8c93cc17e1e91829455d6ba4a617c344dbb458e318848c7e14e98d40"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_3rd/main.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_3rd/main.py",
+    "bytes": 7327,
+    "sha256": "d8850ceb692877d6bc8a2290d16b5bc497b7c7e7330a8aa81fa393935df13af3"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_3rd/README.md",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_3rd/README.md",
+    "bytes": 2355,
+    "sha256": "b303fcb392d78258729256c5c7dd8ab48118e849d6439cf936bffea0b3033635"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_3rd/visualization.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_3rd/visualization.py",
+    "bytes": 2306,
+    "sha256": "fe8acaacbdfe2c500eec7ccbb2873361bb7010db575ebdf333837adec20a157e"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_again/check_results.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_again/check_results.py",
+    "bytes": 2115,
+    "sha256": "fee3dc7b8c93cc17e1e91829455d6ba4a617c344dbb458e318848c7e14e98d40"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_again/main.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_again/main.py",
+    "bytes": 7327,
+    "sha256": "d8850ceb692877d6bc8a2290d16b5bc497b7c7e7330a8aa81fa393935df13af3"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_again/README.md",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_again/README.md",
+    "bytes": 2355,
+    "sha256": "b303fcb392d78258729256c5c7dd8ab48118e849d6439cf936bffea0b3033635"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_again/visualization.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_again/visualization.py",
+    "bytes": 2306,
+    "sha256": "fe8acaacbdfe2c500eec7ccbb2873361bb7010db575ebdf333837adec20a157e"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/utils/dataset.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/utils/dataset.py",
+    "bytes": 2121,
+    "sha256": "dad2d089be732d83bb3f5a924d9901d224deac8257587b67c1c35f385889f96e"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/utils/geometry.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/utils/geometry.py",
+    "bytes": 4462,
+    "sha256": "830c48f00ddd7ef01c9cfe4ec0a9c973fee902d2189f679a90a616a168f5269f"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/utils/radius.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/utils/radius.py",
+    "bytes": 4890,
+    "sha256": "6299b3fdb7d65a23093df250da3c271115b7c8074c2d4e3ea51e62f7fb3853f0"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/utils/__init__.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/utils/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_again/utils/dataset.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_again/utils/dataset.py",
+    "bytes": 2121,
+    "sha256": "dad2d089be732d83bb3f5a924d9901d224deac8257587b67c1c35f385889f96e"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_again/utils/geometry.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_again/utils/geometry.py",
+    "bytes": 4462,
+    "sha256": "830c48f00ddd7ef01c9cfe4ec0a9c973fee902d2189f679a90a616a168f5269f"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_again/utils/radius.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_again/utils/radius.py",
+    "bytes": 4890,
+    "sha256": "6299b3fdb7d65a23093df250da3c271115b7c8074c2d4e3ea51e62f7fb3853f0"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_again/utils/__init__.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_again/utils/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_3rd/utils/dataset.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_3rd/utils/dataset.py",
+    "bytes": 2121,
+    "sha256": "dad2d089be732d83bb3f5a924d9901d224deac8257587b67c1c35f385889f96e"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_3rd/utils/geometry.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_3rd/utils/geometry.py",
+    "bytes": 4462,
+    "sha256": "830c48f00ddd7ef01c9cfe4ec0a9c973fee902d2189f679a90a616a168f5269f"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_3rd/utils/radius.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_3rd/utils/radius.py",
+    "bytes": 4890,
+    "sha256": "6299b3fdb7d65a23093df250da3c271115b7c8074c2d4e3ea51e62f7fb3853f0"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_3rd/utils/__init__.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun_3rd/utils/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun/utils/dataset.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun/utils/dataset.py",
+    "bytes": 2121,
+    "sha256": "dad2d089be732d83bb3f5a924d9901d224deac8257587b67c1c35f385889f96e"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun/utils/geometry.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun/utils/geometry.py",
+    "bytes": 4462,
+    "sha256": "830c48f00ddd7ef01c9cfe4ec0a9c973fee902d2189f679a90a616a168f5269f"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun/utils/radius.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun/utils/radius.py",
+    "bytes": 4890,
+    "sha256": "6299b3fdb7d65a23093df250da3c271115b7c8074c2d4e3ea51e62f7fb3853f0"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun/utils/__init__.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production_longrun/utils/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production/utils/dataset.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production/utils/dataset.py",
+    "bytes": 2121,
+    "sha256": "dad2d089be732d83bb3f5a924d9901d224deac8257587b67c1c35f385889f96e"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production/utils/geometry.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production/utils/geometry.py",
+    "bytes": 4462,
+    "sha256": "830c48f00ddd7ef01c9cfe4ec0a9c973fee902d2189f679a90a616a168f5269f"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production/utils/radius.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production/utils/radius.py",
+    "bytes": 4890,
+    "sha256": "6299b3fdb7d65a23093df250da3c271115b7c8074c2d4e3ea51e62f7fb3853f0"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step7_production/utils/__init__.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step7_production/utils/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.6_equilibration/utils/dataset.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.6_equilibration/utils/dataset.py",
+    "bytes": 2121,
+    "sha256": "dad2d089be732d83bb3f5a924d9901d224deac8257587b67c1c35f385889f96e"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.6_equilibration/utils/geometry.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.6_equilibration/utils/geometry.py",
+    "bytes": 4462,
+    "sha256": "830c48f00ddd7ef01c9cfe4ec0a9c973fee902d2189f679a90a616a168f5269f"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.6_equilibration/utils/radius.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.6_equilibration/utils/radius.py",
+    "bytes": 4890,
+    "sha256": "6299b3fdb7d65a23093df250da3c271115b7c8074c2d4e3ea51e62f7fb3853f0"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.6_equilibration/utils/__init__.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.6_equilibration/utils/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.5_equilibration/utils/dataset.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.5_equilibration/utils/dataset.py",
+    "bytes": 2121,
+    "sha256": "dad2d089be732d83bb3f5a924d9901d224deac8257587b67c1c35f385889f96e"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.5_equilibration/utils/geometry.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.5_equilibration/utils/geometry.py",
+    "bytes": 4462,
+    "sha256": "830c48f00ddd7ef01c9cfe4ec0a9c973fee902d2189f679a90a616a168f5269f"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.5_equilibration/utils/radius.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.5_equilibration/utils/radius.py",
+    "bytes": 4890,
+    "sha256": "6299b3fdb7d65a23093df250da3c271115b7c8074c2d4e3ea51e62f7fb3853f0"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.5_equilibration/utils/__init__.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.5_equilibration/utils/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.4_equilibration/utils/dataset.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.4_equilibration/utils/dataset.py",
+    "bytes": 2121,
+    "sha256": "dad2d089be732d83bb3f5a924d9901d224deac8257587b67c1c35f385889f96e"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.4_equilibration/utils/geometry.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.4_equilibration/utils/geometry.py",
+    "bytes": 4462,
+    "sha256": "830c48f00ddd7ef01c9cfe4ec0a9c973fee902d2189f679a90a616a168f5269f"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.4_equilibration/utils/radius.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.4_equilibration/utils/radius.py",
+    "bytes": 4890,
+    "sha256": "6299b3fdb7d65a23093df250da3c271115b7c8074c2d4e3ea51e62f7fb3853f0"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.4_equilibration/utils/__init__.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.4_equilibration/utils/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.3_equilibration/utils/dataset.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.3_equilibration/utils/dataset.py",
+    "bytes": 2121,
+    "sha256": "dad2d089be732d83bb3f5a924d9901d224deac8257587b67c1c35f385889f96e"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.3_equilibration/utils/geometry.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.3_equilibration/utils/geometry.py",
+    "bytes": 4462,
+    "sha256": "830c48f00ddd7ef01c9cfe4ec0a9c973fee902d2189f679a90a616a168f5269f"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.3_equilibration/utils/radius.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.3_equilibration/utils/radius.py",
+    "bytes": 4890,
+    "sha256": "6299b3fdb7d65a23093df250da3c271115b7c8074c2d4e3ea51e62f7fb3853f0"
+  },
+  {
+    "source": "Random Frame Simple Views - Steps 6.3 Onward/step6.3_equilibration/utils/__init__.py",
+    "destination": "research/Random Frame Simple Views - Steps 6.3 Onward/step6.3_equilibration/utils/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source": "Radius Analysis From Step 6.2 Frame 50/utils/analysis.py",
+    "destination": "research/Radius Analysis From Step 6.2 Frame 50/utils/analysis.py",
+    "bytes": 15496,
+    "sha256": "ac770f884b45ec95b8f36b82e1e1e6a8470b34fcf0f982d5b6c6c780a8e9cfba"
+  },
+  {
+    "source": "Radius Analysis From Step 6.2 Frame 50/utils/compute.py",
+    "destination": "research/Radius Analysis From Step 6.2 Frame 50/utils/compute.py",
+    "bytes": 4819,
+    "sha256": "4a11b010241b5ac5a402c3f049e165d73b30ba8b071271da9cf81dad50936124"
+  },
+  {
+    "source": "Radius Analysis From Step 6.2 Frame 50/utils/dataset.py",
+    "destination": "research/Radius Analysis From Step 6.2 Frame 50/utils/dataset.py",
+    "bytes": 2121,
+    "sha256": "dad2d089be732d83bb3f5a924d9901d224deac8257587b67c1c35f385889f96e"
+  },
+  {
+    "source": "Radius Analysis From Step 6.2 Frame 50/utils/geometry.py",
+    "destination": "research/Radius Analysis From Step 6.2 Frame 50/utils/geometry.py",
+    "bytes": 4462,
+    "sha256": "830c48f00ddd7ef01c9cfe4ec0a9c973fee902d2189f679a90a616a168f5269f"
+  },
+  {
+    "source": "Radius Analysis From Step 6.2 Frame 50/utils/radius.py",
+    "destination": "research/Radius Analysis From Step 6.2 Frame 50/utils/radius.py",
+    "bytes": 4890,
+    "sha256": "6299b3fdb7d65a23093df250da3c271115b7c8074c2d4e3ea51e62f7fb3853f0"
+  },
+  {
+    "source": "Radius Analysis From Step 6.2 Frame 50/utils/source.py",
+    "destination": "research/Radius Analysis From Step 6.2 Frame 50/utils/source.py",
+    "bytes": 2159,
+    "sha256": "2075cec8ad72dd989e33c1c089cf7c0ba60c45a489f34bf69bf4b0ff5df6ee9a"
+  },
+  {
+    "source": "Radius Analysis From Step 6.2 Frame 50/utils/storage.py",
+    "destination": "research/Radius Analysis From Step 6.2 Frame 50/utils/storage.py",
+    "bytes": 1636,
+    "sha256": "c6911bc5cc9250ea4e5c3722575158d50cd3e8471b0474a297bee9f1b941506e"
+  },
+  {
+    "source": "Radius Analysis From Step 6.2 Frame 50/utils/__init__.py",
+    "destination": "research/Radius Analysis From Step 6.2 Frame 50/utils/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source": "Leaflet Surface Validation/utils/analysis.py",
+    "destination": "research/Leaflet Surface Validation/utils/analysis.py",
+    "bytes": 15259,
+    "sha256": "ad0521b38605ee0f05d7d6cd05be56fbc4349f9753136300c4c408975b06a0b0"
+  },
+  {
+    "source": "Leaflet Surface Validation/utils/baseline.py",
+    "destination": "research/Leaflet Surface Validation/utils/baseline.py",
+    "bytes": 4462,
+    "sha256": "830c48f00ddd7ef01c9cfe4ec0a9c973fee902d2189f679a90a616a168f5269f"
+  },
+  {
+    "source": "Leaflet Surface Validation/utils/dataset.py",
+    "destination": "research/Leaflet Surface Validation/utils/dataset.py",
+    "bytes": 2121,
+    "sha256": "dad2d089be732d83bb3f5a924d9901d224deac8257587b67c1c35f385889f96e"
+  },
+  {
+    "source": "Leaflet Surface Validation/utils/samples.py",
+    "destination": "research/Leaflet Surface Validation/utils/samples.py",
+    "bytes": 3726,
+    "sha256": "3cee8219d8ddbe8011c37d18b9876288a786eb4cba2bdfbab8eaf569c4aea18d"
+  },
+  {
+    "source": "Leaflet Surface Validation/utils/surfaces.py",
+    "destination": "research/Leaflet Surface Validation/utils/surfaces.py",
+    "bytes": 5324,
+    "sha256": "e0e90523340d9f2da3e5a472bc4b24b4d06e5eb4715c8fdc964a7f8a790b174a"
+  },
+  {
+    "source": "Leaflet Surface Validation/utils/__init__.py",
+    "destination": "research/Leaflet Surface Validation/utils/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source": "Leaflet Assignment Review/utils/analysis.py",
+    "destination": "research/Leaflet Assignment Review/utils/analysis.py",
+    "bytes": 13454,
+    "sha256": "2463d6ef633800485b25d978bf39b6502c1e25ff700b9e660e68ce10ac33eee2"
+  },
+  {
+    "source": "Leaflet Assignment Review/utils/dataset.py",
+    "destination": "research/Leaflet Assignment Review/utils/dataset.py",
+    "bytes": 2121,
+    "sha256": "dad2d089be732d83bb3f5a924d9901d224deac8257587b67c1c35f385889f96e"
+  },
+  {
+    "source": "Leaflet Assignment Review/utils/review.py",
+    "destination": "research/Leaflet Assignment Review/utils/review.py",
+    "bytes": 3132,
+    "sha256": "383d34a030169a8739d1c3658539d0ee6e5be345cc0655b0bc9f0339a1fcfabc"
+  },
+  {
+    "source": "Leaflet Assignment Review/utils/__init__.py",
+    "destination": "research/Leaflet Assignment Review/utils/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source": "Leaflet Assignment Review/inputs/baseline/README.md",
+    "destination": "research/Leaflet Assignment Review/inputs/baseline/README.md",
+    "bytes": 666,
+    "sha256": "98d10715abf1c30bfd672fcc46ce0b7199f7b5f8046745666182c199ecb7bff0"
+  },
+  {
+    "source": "Fixed Leaflet Labels from Step 6.0/utils/dataset.py",
+    "destination": "research/Fixed Leaflet Labels from Step 6.0/utils/dataset.py",
+    "bytes": 2121,
+    "sha256": "dad2d089be732d83bb3f5a924d9901d224deac8257587b67c1c35f385889f96e"
+  },
+  {
+    "source": "Fixed Leaflet Labels from Step 6.0/utils/__init__.py",
+    "destination": "research/Fixed Leaflet Labels from Step 6.0/utils/__init__.py",
+    "bytes": 70,
+    "sha256": "e26a98fc1e3037396ae0d5bb88f74fdf1b77b4a49ce25f948f1a77a797a5a6c1"
+  },
+  {
+    "source": "FeaStNet Energy Pooling Comparison - Step 6.4 Holdout/models/networks.py",
+    "destination": "research/FeaStNet Energy Pooling Comparison - Step 6.4 Holdout/models/networks.py",
+    "bytes": 1999,
+    "sha256": "145646a616ca45dda9721ba1983778c95ab46a923dce6f6860ab5cb10d12b27e"
+  },
+  {
+    "source": "FeaStNet Energy Pooling Comparison - Step 6.4 Holdout/models/separate_leaflet_networks.py",
+    "destination": "research/FeaStNet Energy Pooling Comparison - Step 6.4 Holdout/models/separate_leaflet_networks.py",
+    "bytes": 2037,
+    "sha256": "496d14491f869f6ad37766b3f33bcf97f320637059b08685b857c70d6517f841"
+  },
+  {
+    "source": "FeaStNet Energy Pooling Comparison - Step 6.4 Holdout/utils/dataset.py",
+    "destination": "research/FeaStNet Energy Pooling Comparison - Step 6.4 Holdout/utils/dataset.py",
+    "bytes": 9125,
+    "sha256": "ab44f0d82bab12f53633506a604ee3faff3ce4a1c3d15d9c07ca492a608ea30d"
+  },
+  {
+    "source": "FeaStNet Energy Pooling Comparison - Step 6.4 Holdout/utils/export.py",
+    "destination": "research/FeaStNet Energy Pooling Comparison - Step 6.4 Holdout/utils/export.py",
+    "bytes": 3774,
+    "sha256": "ab218adfdd534c4a54176eec2c4df0e47c6d18123c7a46a6dd7f8ba6e263326b"
+  },
+  {
+    "source": "FeaStNet Energy Pooling Comparison - Step 6.4 Holdout/utils/radial_mesh.py",
+    "destination": "research/FeaStNet Energy Pooling Comparison - Step 6.4 Holdout/utils/radial_mesh.py",
+    "bytes": 8505,
+    "sha256": "e4f4259096f88a8618e8ffa5faf072abc030cce6a6ce44d9ad30dcca11eb9c2c"
+  },
+  {
+    "source": "FeaStNet Energy Pooling Comparison - Step 6.4 Holdout/utils/train_eval.py",
+    "destination": "research/FeaStNet Energy Pooling Comparison - Step 6.4 Holdout/utils/train_eval.py",
+    "bytes": 3395,
+    "sha256": "223f324ba7278c85df2bd5e7547497f4f38dad8f3ac9baffef037d31a67cecdb"
+  },
+  {
+    "source": "FeaStNet Energy Pooling Comparison - Step 6.4 Holdout/models/conv/feastconv.py",
+    "destination": "research/FeaStNet Energy Pooling Comparison - Step 6.4 Holdout/models/conv/feastconv.py",
+    "bytes": 4370,
+    "sha256": "2ef3c5ed11a2c90e66b47025567384000cb560b9086e9cce6982a652c990af1e"
+  },
+  {
+    "source": "FeaStNet Energy Pooling Comparison - Step 6.4 Holdout/models/conv/__init__.py",
+    "destination": "research/FeaStNet Energy Pooling Comparison - Step 6.4 Holdout/models/conv/__init__.py",
+    "bytes": 33,
+    "sha256": "97f85da980c99028ed82073dcb14230b407e056c367a2148f292469d7783c109"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/For Professor/FIGURE_GUIDE.md",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/For Professor/FIGURE_GUIDE.md",
+    "bytes": 1802,
+    "sha256": "4add7242df5d678fbcb16d49d1a61ee4be187912ec360ba94257838450843e09"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/models/networks.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/models/networks.py",
+    "bytes": 2001,
+    "sha256": "00f419160c2aa3063315c605b54508d10da175c8ad2e3e90cefdd77670fc55e9"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/utils/dataset.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/utils/dataset.py",
+    "bytes": 4556,
+    "sha256": "9abbb2814526bb555cc8b1767f5e48ad4d447d25a9202dd9fc18a364d177c84a"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/utils/export.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/utils/export.py",
+    "bytes": 3829,
+    "sha256": "a392259c535f75f741cd3de330e780ef528d526c58210e5d8acdba436d80edc8"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/utils/radial_mesh.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/utils/radial_mesh.py",
+    "bytes": 8505,
+    "sha256": "e4f4259096f88a8618e8ffa5faf072abc030cce6a6ce44d9ad30dcca11eb9c2c"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/utils/train_eval.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/utils/train_eval.py",
+    "bytes": 4217,
+    "sha256": "a83ba283311f02e3c821ffb5077fcc74bd4b9baefdac7264b16c29413cb798b5"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/models/conv/feastconv.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/models/conv/feastconv.py",
+    "bytes": 4370,
+    "sha256": "2ef3c5ed11a2c90e66b47025567384000cb560b9086e9cce6982a652c990af1e"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/models/conv/__init__.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 10000 Epochs/models/conv/__init__.py",
+    "bytes": 33,
+    "sha256": "97f85da980c99028ed82073dcb14230b407e056c367a2148f292469d7783c109"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 1000 Epochs/models/networks.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 1000 Epochs/models/networks.py",
+    "bytes": 2001,
+    "sha256": "00f419160c2aa3063315c605b54508d10da175c8ad2e3e90cefdd77670fc55e9"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 1000 Epochs/utils/dataset.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 1000 Epochs/utils/dataset.py",
+    "bytes": 4556,
+    "sha256": "9abbb2814526bb555cc8b1767f5e48ad4d447d25a9202dd9fc18a364d177c84a"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 1000 Epochs/utils/export.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 1000 Epochs/utils/export.py",
+    "bytes": 3829,
+    "sha256": "a392259c535f75f741cd3de330e780ef528d526c58210e5d8acdba436d80edc8"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 1000 Epochs/utils/radial_mesh.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 1000 Epochs/utils/radial_mesh.py",
+    "bytes": 8505,
+    "sha256": "e4f4259096f88a8618e8ffa5faf072abc030cce6a6ce44d9ad30dcca11eb9c2c"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 1000 Epochs/utils/train_eval.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 1000 Epochs/utils/train_eval.py",
+    "bytes": 4217,
+    "sha256": "a83ba283311f02e3c821ffb5077fcc74bd4b9baefdac7264b16c29413cb798b5"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 1000 Epochs/models/conv/feastconv.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 1000 Epochs/models/conv/feastconv.py",
+    "bytes": 4370,
+    "sha256": "2ef3c5ed11a2c90e66b47025567384000cb560b9086e9cce6982a652c990af1e"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 1000 Epochs/models/conv/__init__.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 1000 Epochs/models/conv/__init__.py",
+    "bytes": 33,
+    "sha256": "97f85da980c99028ed82073dcb14230b407e056c367a2148f292469d7783c109"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 100 Epochs/models/networks.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 100 Epochs/models/networks.py",
+    "bytes": 2001,
+    "sha256": "00f419160c2aa3063315c605b54508d10da175c8ad2e3e90cefdd77670fc55e9"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 100 Epochs/utils/dataset.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 100 Epochs/utils/dataset.py",
+    "bytes": 4556,
+    "sha256": "9abbb2814526bb555cc8b1767f5e48ad4d447d25a9202dd9fc18a364d177c84a"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 100 Epochs/utils/export.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 100 Epochs/utils/export.py",
+    "bytes": 3829,
+    "sha256": "a392259c535f75f741cd3de330e780ef528d526c58210e5d8acdba436d80edc8"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 100 Epochs/utils/radial_mesh.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 100 Epochs/utils/radial_mesh.py",
+    "bytes": 8505,
+    "sha256": "e4f4259096f88a8618e8ffa5faf072abc030cce6a6ce44d9ad30dcca11eb9c2c"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 100 Epochs/utils/train_eval.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 100 Epochs/utils/train_eval.py",
+    "bytes": 4217,
+    "sha256": "a83ba283311f02e3c821ffb5077fcc74bd4b9baefdac7264b16c29413cb798b5"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 100 Epochs/models/conv/feastconv.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 100 Epochs/models/conv/feastconv.py",
+    "bytes": 4370,
+    "sha256": "2ef3c5ed11a2c90e66b47025567384000cb560b9086e9cce6982a652c990af1e"
+  },
+  {
+    "source": "FeaStNet 3D Latent Space - Step 6.4 Holdout - 100 Epochs/models/conv/__init__.py",
+    "destination": "research/FeaStNet 3D Latent Space - Step 6.4 Holdout - 100 Epochs/models/conv/__init__.py",
+    "bytes": 33,
+    "sha256": "97f85da980c99028ed82073dcb14230b407e056c367a2148f292469d7783c109"
+  },
+  {
+    "source": "Direction-Aware Leaflet Study/utils/analysis.py",
+    "destination": "research/Direction-Aware Leaflet Study/utils/analysis.py",
+    "bytes": 14655,
+    "sha256": "b5bfb68dd33d667c74f518cfa186430ec42ae6c47f4f9ab593bb833bf242e5e7"
+  },
+  {
+    "source": "Direction-Aware Leaflet Study/utils/baseline.py",
+    "destination": "research/Direction-Aware Leaflet Study/utils/baseline.py",
+    "bytes": 4462,
+    "sha256": "830c48f00ddd7ef01c9cfe4ec0a9c973fee902d2189f679a90a616a168f5269f"
+  },
+  {
+    "source": "Direction-Aware Leaflet Study/utils/dataset.py",
+    "destination": "research/Direction-Aware Leaflet Study/utils/dataset.py",
+    "bytes": 2121,
+    "sha256": "dad2d089be732d83bb3f5a924d9901d224deac8257587b67c1c35f385889f96e"
+  },
+  {
+    "source": "Direction-Aware Leaflet Study/utils/method.py",
+    "destination": "research/Direction-Aware Leaflet Study/utils/method.py",
+    "bytes": 6530,
+    "sha256": "f47b821c9a93de1f2130c8a1515377b84e1a54b17c563c2240f24e9e07401b44"
+  },
+  {
+    "source": "Direction-Aware Leaflet Study/utils/samples.py",
+    "destination": "research/Direction-Aware Leaflet Study/utils/samples.py",
+    "bytes": 3937,
+    "sha256": "bce0df19c8ebb0fb35ef47eb23a33c402e0c90a92f13fa709e6fee9166fe6b9e"
+  },
+  {
+    "source": "Direction-Aware Leaflet Study/utils/__init__.py",
+    "destination": "research/Direction-Aware Leaflet Study/utils/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source": "Bilayer with hole/code/main.py",
+    "destination": "research/Bilayer with hole/code/main.py",
+    "bytes": 20766,
+    "sha256": "8df1a88af19f9ec85ecfe824db45c1ad951a2da5c3c61c78cef498276daf5f4d"
+  },
+  {
+    "source": "Bilayer with hole/code/verify_results.py",
+    "destination": "research/Bilayer with hole/code/verify_results.py",
+    "bytes": 2855,
+    "sha256": "b82463a2249f3d51403c2e09857bd0201340ecf3df8c90fd810fb9b87f2b6b52"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial/main.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial/main.py",
+    "bytes": 6929,
+    "sha256": "66973004b287eecac227292f9f8976b7c1c986372a6d516bd81e08bbe9f204e3"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial/README.md",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial/README.md",
+    "bytes": 2933,
+    "sha256": "507102975957ced54447745a65369009f13598c04b07b630bc56b502bc6f3aeb"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial/RUN.md",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial/RUN.md",
+    "bytes": 1293,
+    "sha256": "d87ec9f4f564d10e2bd51a77cb85d1af2581a6b4cf192020fa7584bef0d094c8"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial/trial_report.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial/trial_report.py",
+    "bytes": 8595,
+    "sha256": "4b957ddcc8d0fce5676ac025d3b4eb5e2502274c14c27f78b779123b54f73124"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial/visualization.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial/visualization.py",
+    "bytes": 8115,
+    "sha256": "d0fa1b776fe93b6373504bd9bd04fa62344b4d3101a3b67421860488588229ef"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial - 1000 Epochs/compare_thickness_runs.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial - 1000 Epochs/compare_thickness_runs.py",
+    "bytes": 4122,
+    "sha256": "9531795ea0ce3452cbd435baada237ca8b344aa636a8f09973031cc548937bf8"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial - 1000 Epochs/COMPARISON.md",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial - 1000 Epochs/COMPARISON.md",
+    "bytes": 1030,
+    "sha256": "ba465704c3e15ab3941b62952077f4036bb0481c4eb6c8676babfcff0a31b3f7"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial - 1000 Epochs/main.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial - 1000 Epochs/main.py",
+    "bytes": 6929,
+    "sha256": "66973004b287eecac227292f9f8976b7c1c986372a6d516bd81e08bbe9f204e3"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial - 1000 Epochs/README.md",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial - 1000 Epochs/README.md",
+    "bytes": 2938,
+    "sha256": "e4b2aaa2f4f17d16a9e261aaaa97d05d39b3711e0baa603f6addd23021b4f48b"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial - 1000 Epochs/RUN.md",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial - 1000 Epochs/RUN.md",
+    "bytes": 1314,
+    "sha256": "499681f0756f16d3b7f9465017c427d05466ebd2f358bf313de83c56af6e7587"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial - 1000 Epochs/trial_report.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial - 1000 Epochs/trial_report.py",
+    "bytes": 8595,
+    "sha256": "4b957ddcc8d0fce5676ac025d3b4eb5e2502274c14c27f78b779123b54f73124"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial - 1000 Epochs/visualization.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial - 1000 Epochs/visualization.py",
+    "bytes": 8115,
+    "sha256": "d0fa1b776fe93b6373504bd9bd04fa62344b4d3101a3b67421860488588229ef"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial - 10000 Epochs/main.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial - 10000 Epochs/main.py",
+    "bytes": 9293,
+    "sha256": "214543ebb36dc40093389862a6d930265e1c1b44c3086a1999ab977a1592eb5e"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial - 10000 Epochs/plot_results.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial - 10000 Epochs/plot_results.py",
+    "bytes": 11456,
+    "sha256": "31ba0144bf3bd51bab44a3e246fcf7c337b3a5bd78e11858b081bd7161892c1a"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial - 10000 Epochs/README.md",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial - 10000 Epochs/README.md",
+    "bytes": 2944,
+    "sha256": "0b6d29289a38c2b8ba480140fa8dcaf6879bc6fb64980b5d7bd513a8d1fdaaf7"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial - 10000 Epochs/RUN.md",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial - 10000 Epochs/RUN.md",
+    "bytes": 1229,
+    "sha256": "fe4f4c1a762aa42e0e195233ba411b11fa7b3a7356ed9a5b7240f2cace606432"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial - 10000 Epochs/run_experiment.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial - 10000 Epochs/run_experiment.py",
+    "bytes": 3668,
+    "sha256": "a0829e3cddf10ca7ccfb1fcfda535d9bc673b95a394e670cc3191d482657be73"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial - 10000 Epochs/trial_report.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial - 10000 Epochs/trial_report.py",
+    "bytes": 8595,
+    "sha256": "4b957ddcc8d0fce5676ac025d3b4eb5e2502274c14c27f78b779123b54f73124"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial - 10000 Epochs/visualization.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial - 10000 Epochs/visualization.py",
+    "bytes": 8115,
+    "sha256": "d0fa1b776fe93b6373504bd9bd04fa62344b4d3101a3b67421860488588229ef"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/main.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/main.py",
+    "bytes": 6519,
+    "sha256": "a24f8b9e232ec045c1bc300623d8327b6b777fe4566665a69ac00de01f143cb2"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/README.md",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/README.md",
+    "bytes": 3000,
+    "sha256": "a4d154ce38f333988735bee4cd259e93c0b4efdaaf9b86a016dac1229530e717"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/RUN.md",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/RUN.md",
+    "bytes": 1834,
+    "sha256": "aff2b7ba508a9596f0949e621d4a3d29fd7f623ac16ae29ec78cceee671d61a8"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/visualization.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/visualization.py",
+    "bytes": 12903,
+    "sha256": "d10c50d3999b7ccc89c7ad3dc1fa6584608885cda595522701437b19a4d49dd4"
+  },
+  {
+    "source": "Bilayer with hole/Full Dataset - Run 01/README.md",
+    "destination": "research/Bilayer with hole/Full Dataset - Run 01/README.md",
+    "bytes": 3262,
+    "sha256": "48bc6f99996908e2ab29933270c1a704b50e183e22a0e68038f9abffb5003bfb"
+  },
+  {
+    "source": "Bilayer with hole/Full Dataset - Run 02/README.md",
+    "destination": "research/Bilayer with hole/Full Dataset - Run 02/README.md",
+    "bytes": 2725,
+    "sha256": "f100cfecd4658bb8337a32593e30aef8a707e5a52bc8a43bbe831ca7dce71470"
+  },
+  {
+    "source": "Bilayer with hole/Full Dataset - Run 02/code/audit_all.py",
+    "destination": "research/Bilayer with hole/Full Dataset - Run 02/code/audit_all.py",
+    "bytes": 10672,
+    "sha256": "e55f63fe6f99be7bf982af150da1a6f105225897ddc91a939eaacab6d4374ee0"
+  },
+  {
+    "source": "Bilayer with hole/Full Dataset - Run 02/code/export_all.py",
+    "destination": "research/Bilayer with hole/Full Dataset - Run 02/code/export_all.py",
+    "bytes": 16377,
+    "sha256": "f4749a8e1ca50cf30ceaf1d57a5d3c513a01cb2fa4a398ce12e90ff0ee6f382c"
+  },
+  {
+    "source": "Bilayer with hole/Full Dataset - Run 02/code/finish_run.py",
+    "destination": "research/Bilayer with hole/Full Dataset - Run 02/code/finish_run.py",
+    "bytes": 11683,
+    "sha256": "9eb87c6c0536d0a4bad0cceb6a0fafa96c812430cf01d40c42e6f2eff622f3fa"
+  },
+  {
+    "source": "Bilayer with hole/Full Dataset - Run 02/code/full_run.py",
+    "destination": "research/Bilayer with hole/Full Dataset - Run 02/code/full_run.py",
+    "bytes": 14034,
+    "sha256": "2b8c10dac38716ebd77b8fe39e28a98f5962e936c4f2e6e3a1e4bbbd6954ea80"
+  },
+  {
+    "source": "Bilayer with hole/Full Dataset - Run 02/code/main.py",
+    "destination": "research/Bilayer with hole/Full Dataset - Run 02/code/main.py",
+    "bytes": 20834,
+    "sha256": "8523754ffc2ebf2997937c16628864911934f8e0b6372c63ce448c166f002acb"
+  },
+  {
+    "source": "Bilayer with hole/Full Dataset - Run 02/code/repair.py",
+    "destination": "research/Bilayer with hole/Full Dataset - Run 02/code/repair.py",
+    "bytes": 4477,
+    "sha256": "5a43183040efd5c47b46b166b0e83474ad7f5dbd03204bc1c3ecb3b1b177ed3e"
+  },
+  {
+    "source": "Bilayer with hole/Full Dataset - Run 02/code/RUN.md",
+    "destination": "research/Bilayer with hole/Full Dataset - Run 02/code/RUN.md",
+    "bytes": 1443,
+    "sha256": "ec6b67a9164eb0a9a663a088c207cbacaad8e1c84bd0b6266d9e9a9412b8925f"
+  },
+  {
+    "source": "Bilayer with hole/Full Dataset - Run 02/code/zipper.py",
+    "destination": "research/Bilayer with hole/Full Dataset - Run 02/code/zipper.py",
+    "bytes": 2071,
+    "sha256": "41f2ac547c7cb774bfab0313a9692da646e124bae836e9761e85f3c0f780b3f9"
+  },
+  {
+    "source": "Bilayer with hole/Full Dataset - Run 02/code/utils/mesh.py",
+    "destination": "research/Bilayer with hole/Full Dataset - Run 02/code/utils/mesh.py",
+    "bytes": 8400,
+    "sha256": "d43355e00989d2546df02493504c1eaefad4f81b1510043fdf447ec75116a999"
+  },
+  {
+    "source": "Bilayer with hole/Full Dataset - Run 02/code/utils/radial_mesh.py",
+    "destination": "research/Bilayer with hole/Full Dataset - Run 02/code/utils/radial_mesh.py",
+    "bytes": 8505,
+    "sha256": "e4f4259096f88a8618e8ffa5faf072abc030cce6a6ce44d9ad30dcca11eb9c2c"
+  },
+  {
+    "source": "Bilayer with hole/Full Dataset - Run 02/code/utils/__init__.py",
+    "destination": "research/Bilayer with hole/Full Dataset - Run 02/code/utils/__init__.py",
+    "bytes": 41,
+    "sha256": "45602416ea35d0076a1cae3a75e4b61f6cf286db0a00fc8ff86a87493507df40"
+  },
+  {
+    "source": "Bilayer with hole/Full Dataset - Run 01/code/containment.py",
+    "destination": "research/Bilayer with hole/Full Dataset - Run 01/code/containment.py",
+    "bytes": 2476,
+    "sha256": "b17d01b42cece9d3389a785bc01cad4ce8290d6dd881738ff4ec7d9943f4eec5"
+  },
+  {
+    "source": "Bilayer with hole/Full Dataset - Run 01/code/finish_run.py",
+    "destination": "research/Bilayer with hole/Full Dataset - Run 01/code/finish_run.py",
+    "bytes": 11683,
+    "sha256": "9eb87c6c0536d0a4bad0cceb6a0fafa96c812430cf01d40c42e6f2eff622f3fa"
+  },
+  {
+    "source": "Bilayer with hole/Full Dataset - Run 01/code/full_run.py",
+    "destination": "research/Bilayer with hole/Full Dataset - Run 01/code/full_run.py",
+    "bytes": 14034,
+    "sha256": "2b8c10dac38716ebd77b8fe39e28a98f5962e936c4f2e6e3a1e4bbbd6954ea80"
+  },
+  {
+    "source": "Bilayer with hole/Full Dataset - Run 01/code/main.py",
+    "destination": "research/Bilayer with hole/Full Dataset - Run 01/code/main.py",
+    "bytes": 20834,
+    "sha256": "8523754ffc2ebf2997937c16628864911934f8e0b6372c63ce448c166f002acb"
+  },
+  {
+    "source": "Bilayer with hole/Full Dataset - Run 01/code/repair.py",
+    "destination": "research/Bilayer with hole/Full Dataset - Run 01/code/repair.py",
+    "bytes": 4477,
+    "sha256": "5a43183040efd5c47b46b166b0e83474ad7f5dbd03204bc1c3ecb3b1b177ed3e"
+  },
+  {
+    "source": "Bilayer with hole/Full Dataset - Run 01/code/RUN.md",
+    "destination": "research/Bilayer with hole/Full Dataset - Run 01/code/RUN.md",
+    "bytes": 1247,
+    "sha256": "e52f0b69db206ee285a0ae1f69eb2544fd2ef0420fb0391061e2304cd8db02a5"
+  },
+  {
+    "source": "Bilayer with hole/Full Dataset - Run 01/code/zipper.py",
+    "destination": "research/Bilayer with hole/Full Dataset - Run 01/code/zipper.py",
+    "bytes": 2071,
+    "sha256": "41f2ac547c7cb774bfab0313a9692da646e124bae836e9761e85f3c0f780b3f9"
+  },
+  {
+    "source": "Bilayer with hole/Full Dataset - Run 01/code/utils/mesh.py",
+    "destination": "research/Bilayer with hole/Full Dataset - Run 01/code/utils/mesh.py",
+    "bytes": 8400,
+    "sha256": "d43355e00989d2546df02493504c1eaefad4f81b1510043fdf447ec75116a999"
+  },
+  {
+    "source": "Bilayer with hole/Full Dataset - Run 01/code/utils/radial_mesh.py",
+    "destination": "research/Bilayer with hole/Full Dataset - Run 01/code/utils/radial_mesh.py",
+    "bytes": 8505,
+    "sha256": "e4f4259096f88a8618e8ffa5faf072abc030cce6a6ce44d9ad30dcca11eb9c2c"
+  },
+  {
+    "source": "Bilayer with hole/Full Dataset - Run 01/code/utils/__init__.py",
+    "destination": "research/Bilayer with hole/Full Dataset - Run 01/code/utils/__init__.py",
+    "bytes": 41,
+    "sha256": "45602416ea35d0076a1cae3a75e4b61f6cf286db0a00fc8ff86a87493507df40"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/1000 Epoch Repeat/compare_run.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/1000 Epoch Repeat/compare_run.py",
+    "bytes": 4584,
+    "sha256": "2c73b6d45ee9a77cb339eadf237f34d4f3b2f2ba3832600606d9bbf978f58497"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/1000 Epoch Repeat/COMPARISON.md",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/1000 Epoch Repeat/COMPARISON.md",
+    "bytes": 1114,
+    "sha256": "a20054b26c6f1132c16860bf1199e25632195c11cab9e20ed1b65a9f2b35008b"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/1000 Epoch Repeat/main.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/1000 Epoch Repeat/main.py",
+    "bytes": 6519,
+    "sha256": "a24f8b9e232ec045c1bc300623d8327b6b777fe4566665a69ac00de01f143cb2"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/1000 Epoch Repeat/README.md",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/1000 Epoch Repeat/README.md",
+    "bytes": 3208,
+    "sha256": "6cfd15a8e0c1a9882becfa360f19631d387ad697783ecb6bea114a720fc739b8"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/1000 Epoch Repeat/RUN.md",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/1000 Epoch Repeat/RUN.md",
+    "bytes": 2083,
+    "sha256": "6e470c5de4da65e18c053080bc453363d5cbab0ce17bf256282fcb1d4b368ff2"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/1000 Epoch Repeat/visualization.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/1000 Epoch Repeat/visualization.py",
+    "bytes": 14053,
+    "sha256": "99c3d5f18cab8bd765469ab8113a83ac07aee433bfad3a622480497fc0c6a446"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/500 Epoch Repeat/compare_run.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/500 Epoch Repeat/compare_run.py",
+    "bytes": 4221,
+    "sha256": "7ef2a3f2faab4f26dce7b20b41444605a090ecc4a0ba62dd16a2058cb4b3fe72"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/500 Epoch Repeat/COMPARISON.md",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/500 Epoch Repeat/COMPARISON.md",
+    "bytes": 866,
+    "sha256": "0446641b587053d73c31a846658b7918fd02b33d0572a3b3e187f058683ad596"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/500 Epoch Repeat/main.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/500 Epoch Repeat/main.py",
+    "bytes": 6519,
+    "sha256": "a24f8b9e232ec045c1bc300623d8327b6b777fe4566665a69ac00de01f143cb2"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/500 Epoch Repeat/README.md",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/500 Epoch Repeat/README.md",
+    "bytes": 3215,
+    "sha256": "824b9606a49d794d231e42d0a481c51bf1550014f58f62f294ed3dec635a172b"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/500 Epoch Repeat/RUN.md",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/500 Epoch Repeat/RUN.md",
+    "bytes": 2080,
+    "sha256": "badd8704ceadb4c0ebd126a315b113c35dcca5b38389b0e2f63576216bfebdab"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/500 Epoch Repeat/visualization.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/500 Epoch Repeat/visualization.py",
+    "bytes": 13951,
+    "sha256": "a4238bfb2b02b5e60a7db7fc4f469b89d3cb711e016eec890b3b4887d1ef0976"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/models/networks.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/models/networks.py",
+    "bytes": 2037,
+    "sha256": "496d14491f869f6ad37766b3f33bcf97f320637059b08685b857c70d6517f841"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/compare_checkpoints.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/compare_checkpoints.py",
+    "bytes": 3716,
+    "sha256": "a5973ac9e7ae899d8fffcde49e7b65f6bb78b7391f3d20dea1b2f5fc85790f59"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/COMPARISON.md",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/COMPARISON.md",
+    "bytes": 493,
+    "sha256": "022c09c7798eb9f820c1118afca4f2acee02e35293d92d56834cdc91f7249a69"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/main.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/main.py",
+    "bytes": 6519,
+    "sha256": "a24f8b9e232ec045c1bc300623d8327b6b777fe4566665a69ac00de01f143cb2"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/prepare_step64_trial.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/prepare_step64_trial.py",
+    "bytes": 3350,
+    "sha256": "794bbab63529f1bdd3d5ac0418b58379ad9c1f705c49541a99fe9fdf6b87999b"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/README.md",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/README.md",
+    "bytes": 3796,
+    "sha256": "0a03fbe195a9bdc0c59fea4f70121175a50c2a9a0394d2dde9de06e908a66046"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/redraw_graphs.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/redraw_graphs.py",
+    "bytes": 19240,
+    "sha256": "50b100b55961968db446ad8e1f94046747a3a16c17392730d86b19af37f6cb1f"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/RUN.md",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/RUN.md",
+    "bytes": 869,
+    "sha256": "af720f413279655b2b969db531d8b4b4fc9bdf66fe947498b086f5dab41b0a17"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/visualization.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/visualization.py",
+    "bytes": 15088,
+    "sha256": "d4e16c69a4c0b45391c32b1c25cfac552ad24a43fd80cd260bc310cf90428a70"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/compare_checkpoints.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/compare_checkpoints.py",
+    "bytes": 3726,
+    "sha256": "a4f1e5ec63853718ba51694dd9f2f2a8dfe8e27ad798c73441abd91ccd22f533"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/COMPARISON.md",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/COMPARISON.md",
+    "bytes": 496,
+    "sha256": "98283c30b390f3d731235bd8481b0a6e5f0383094b4e563deffcf7ab4784ee64"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/main.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/main.py",
+    "bytes": 8795,
+    "sha256": "9b9d553a262b615a0655c1a4193a26fc46d663005083746fa161f0e62393a0ae"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/prepare_step64_trial.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/prepare_step64_trial.py",
+    "bytes": 3350,
+    "sha256": "794bbab63529f1bdd3d5ac0418b58379ad9c1f705c49541a99fe9fdf6b87999b"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/README.md",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/README.md",
+    "bytes": 3800,
+    "sha256": "6acd36d7ec1a1118ffd463734b2805b70ad5bd6d601b8bb6b910bbb37b766089"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/redraw_graphs.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/redraw_graphs.py",
+    "bytes": 19247,
+    "sha256": "fb378d5f65bd284c135dd11bd26ef8a5bef6960cd079422c32d9da8ce0a5d7bc"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/RUN.md",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/RUN.md",
+    "bytes": 1075,
+    "sha256": "9aed2f9bb00098b5ebc76e6e97498b889e4a12417be5342c0b1eb99f636e5268"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/visualization.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/visualization.py",
+    "bytes": 15088,
+    "sha256": "d4e16c69a4c0b45391c32b1c25cfac552ad24a43fd80cd260bc310cf90428a70"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/utils/dataset.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/utils/dataset.py",
+    "bytes": 9125,
+    "sha256": "ab44f0d82bab12f53633506a604ee3faff3ce4a1c3d15d9c07ca492a608ea30d"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/utils/export.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/utils/export.py",
+    "bytes": 3774,
+    "sha256": "ab218adfdd534c4a54176eec2c4df0e47c6d18123c7a46a6dd7f8ba6e263326b"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/utils/radial_mesh.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/utils/radial_mesh.py",
+    "bytes": 8505,
+    "sha256": "e4f4259096f88a8618e8ffa5faf072abc030cce6a6ce44d9ad30dcca11eb9c2c"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/utils/train_eval.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/utils/train_eval.py",
+    "bytes": 3395,
+    "sha256": "223f324ba7278c85df2bd5e7547497f4f38dad8f3ac9baffef037d31a67cecdb"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/models/networks.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/models/networks.py",
+    "bytes": 2037,
+    "sha256": "496d14491f869f6ad37766b3f33bcf97f320637059b08685b857c70d6517f841"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/utils/dataset.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/utils/dataset.py",
+    "bytes": 9125,
+    "sha256": "ab44f0d82bab12f53633506a604ee3faff3ce4a1c3d15d9c07ca492a608ea30d"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/utils/export.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/utils/export.py",
+    "bytes": 3774,
+    "sha256": "ab218adfdd534c4a54176eec2c4df0e47c6d18123c7a46a6dd7f8ba6e263326b"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/utils/radial_mesh.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/utils/radial_mesh.py",
+    "bytes": 8505,
+    "sha256": "e4f4259096f88a8618e8ffa5faf072abc030cce6a6ce44d9ad30dcca11eb9c2c"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/utils/train_eval.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/utils/train_eval.py",
+    "bytes": 3395,
+    "sha256": "223f324ba7278c85df2bd5e7547497f4f38dad8f3ac9baffef037d31a67cecdb"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/models/conv/feastconv.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/models/conv/feastconv.py",
+    "bytes": 4370,
+    "sha256": "2ef3c5ed11a2c90e66b47025567384000cb560b9086e9cce6982a652c990af1e"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/models/conv/__init__.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 10000 Epochs/models/conv/__init__.py",
+    "bytes": 33,
+    "sha256": "97f85da980c99028ed82073dcb14230b407e056c367a2148f292469d7783c109"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/models/networks.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/models/networks.py",
+    "bytes": 2037,
+    "sha256": "496d14491f869f6ad37766b3f33bcf97f320637059b08685b857c70d6517f841"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/utils/dataset.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/utils/dataset.py",
+    "bytes": 9125,
+    "sha256": "ab44f0d82bab12f53633506a604ee3faff3ce4a1c3d15d9c07ca492a608ea30d"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/utils/export.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/utils/export.py",
+    "bytes": 3774,
+    "sha256": "ab218adfdd534c4a54176eec2c4df0e47c6d18123c7a46a6dd7f8ba6e263326b"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/utils/radial_mesh.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/utils/radial_mesh.py",
+    "bytes": 8505,
+    "sha256": "e4f4259096f88a8618e8ffa5faf072abc030cce6a6ce44d9ad30dcca11eb9c2c"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/utils/train_eval.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/utils/train_eval.py",
+    "bytes": 3395,
+    "sha256": "223f324ba7278c85df2bd5e7547497f4f38dad8f3ac9baffef037d31a67cecdb"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/models/conv/feastconv.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/models/conv/feastconv.py",
+    "bytes": 4370,
+    "sha256": "2ef3c5ed11a2c90e66b47025567384000cb560b9086e9cce6982a652c990af1e"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/models/conv/__init__.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/Step 6.4 Holdout - 1000 Epochs/models/conv/__init__.py",
+    "bytes": 33,
+    "sha256": "97f85da980c99028ed82073dcb14230b407e056c367a2148f292469d7783c109"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/models/conv/feastconv.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/models/conv/feastconv.py",
+    "bytes": 4370,
+    "sha256": "2ef3c5ed11a2c90e66b47025567384000cb560b9086e9cce6982a652c990af1e"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/models/conv/__init__.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/models/conv/__init__.py",
+    "bytes": 33,
+    "sha256": "97f85da980c99028ed82073dcb14230b407e056c367a2148f292469d7783c109"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/500 Epoch Repeat/models/networks.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/500 Epoch Repeat/models/networks.py",
+    "bytes": 2037,
+    "sha256": "496d14491f869f6ad37766b3f33bcf97f320637059b08685b857c70d6517f841"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/500 Epoch Repeat/utils/dataset.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/500 Epoch Repeat/utils/dataset.py",
+    "bytes": 9125,
+    "sha256": "ab44f0d82bab12f53633506a604ee3faff3ce4a1c3d15d9c07ca492a608ea30d"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/500 Epoch Repeat/utils/export.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/500 Epoch Repeat/utils/export.py",
+    "bytes": 3774,
+    "sha256": "ab218adfdd534c4a54176eec2c4df0e47c6d18123c7a46a6dd7f8ba6e263326b"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/500 Epoch Repeat/utils/radial_mesh.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/500 Epoch Repeat/utils/radial_mesh.py",
+    "bytes": 8505,
+    "sha256": "e4f4259096f88a8618e8ffa5faf072abc030cce6a6ce44d9ad30dcca11eb9c2c"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/500 Epoch Repeat/utils/train_eval.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/500 Epoch Repeat/utils/train_eval.py",
+    "bytes": 3395,
+    "sha256": "223f324ba7278c85df2bd5e7547497f4f38dad8f3ac9baffef037d31a67cecdb"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/500 Epoch Repeat/models/conv/feastconv.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/500 Epoch Repeat/models/conv/feastconv.py",
+    "bytes": 4370,
+    "sha256": "2ef3c5ed11a2c90e66b47025567384000cb560b9086e9cce6982a652c990af1e"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/500 Epoch Repeat/models/conv/__init__.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/500 Epoch Repeat/models/conv/__init__.py",
+    "bytes": 33,
+    "sha256": "97f85da980c99028ed82073dcb14230b407e056c367a2148f292469d7783c109"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/1000 Epoch Repeat/models/networks.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/1000 Epoch Repeat/models/networks.py",
+    "bytes": 2037,
+    "sha256": "496d14491f869f6ad37766b3f33bcf97f320637059b08685b857c70d6517f841"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/1000 Epoch Repeat/utils/dataset.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/1000 Epoch Repeat/utils/dataset.py",
+    "bytes": 9125,
+    "sha256": "ab44f0d82bab12f53633506a604ee3faff3ce4a1c3d15d9c07ca492a608ea30d"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/1000 Epoch Repeat/utils/export.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/1000 Epoch Repeat/utils/export.py",
+    "bytes": 3774,
+    "sha256": "ab218adfdd534c4a54176eec2c4df0e47c6d18123c7a46a6dd7f8ba6e263326b"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/1000 Epoch Repeat/utils/radial_mesh.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/1000 Epoch Repeat/utils/radial_mesh.py",
+    "bytes": 8505,
+    "sha256": "e4f4259096f88a8618e8ffa5faf072abc030cce6a6ce44d9ad30dcca11eb9c2c"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/1000 Epoch Repeat/utils/train_eval.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/1000 Epoch Repeat/utils/train_eval.py",
+    "bytes": 3395,
+    "sha256": "223f324ba7278c85df2bd5e7547497f4f38dad8f3ac9baffef037d31a67cecdb"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/1000 Epoch Repeat/models/conv/feastconv.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/1000 Epoch Repeat/models/conv/feastconv.py",
+    "bytes": 4370,
+    "sha256": "2ef3c5ed11a2c90e66b47025567384000cb560b9086e9cce6982a652c990af1e"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Total Energy Trial - Run 01/1000 Epoch Repeat/models/conv/__init__.py",
+    "destination": "research/Bilayer with hole/FeaStNet Total Energy Trial - Run 01/1000 Epoch Repeat/models/conv/__init__.py",
+    "bytes": 33,
+    "sha256": "97f85da980c99028ed82073dcb14230b407e056c367a2148f292469d7783c109"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial - 10000 Epochs/models/networks.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial - 10000 Epochs/models/networks.py",
+    "bytes": 2037,
+    "sha256": "496d14491f869f6ad37766b3f33bcf97f320637059b08685b857c70d6517f841"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial - 10000 Epochs/utils/dataset.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial - 10000 Epochs/utils/dataset.py",
+    "bytes": 4473,
+    "sha256": "3cd3756825b919705473e91e6dc05fda83aa689b1c92322cc1e68f5562149f1b"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial - 10000 Epochs/utils/export.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial - 10000 Epochs/utils/export.py",
+    "bytes": 3774,
+    "sha256": "ab218adfdd534c4a54176eec2c4df0e47c6d18123c7a46a6dd7f8ba6e263326b"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial - 10000 Epochs/utils/radial_mesh.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial - 10000 Epochs/utils/radial_mesh.py",
+    "bytes": 8505,
+    "sha256": "e4f4259096f88a8618e8ffa5faf072abc030cce6a6ce44d9ad30dcca11eb9c2c"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial - 10000 Epochs/utils/train_eval.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial - 10000 Epochs/utils/train_eval.py",
+    "bytes": 3773,
+    "sha256": "297d508051e299afceb889b6b678dde31ec66c6285a446f20264236dbf29cfb8"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial - 10000 Epochs/models/conv/feastconv.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial - 10000 Epochs/models/conv/feastconv.py",
+    "bytes": 4370,
+    "sha256": "2ef3c5ed11a2c90e66b47025567384000cb560b9086e9cce6982a652c990af1e"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial - 10000 Epochs/models/conv/__init__.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial - 10000 Epochs/models/conv/__init__.py",
+    "bytes": 33,
+    "sha256": "97f85da980c99028ed82073dcb14230b407e056c367a2148f292469d7783c109"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial - 1000 Epochs/models/networks.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial - 1000 Epochs/models/networks.py",
+    "bytes": 2037,
+    "sha256": "496d14491f869f6ad37766b3f33bcf97f320637059b08685b857c70d6517f841"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial - 1000 Epochs/utils/dataset.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial - 1000 Epochs/utils/dataset.py",
+    "bytes": 4473,
+    "sha256": "3cd3756825b919705473e91e6dc05fda83aa689b1c92322cc1e68f5562149f1b"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial - 1000 Epochs/utils/export.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial - 1000 Epochs/utils/export.py",
+    "bytes": 3774,
+    "sha256": "ab218adfdd534c4a54176eec2c4df0e47c6d18123c7a46a6dd7f8ba6e263326b"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial - 1000 Epochs/utils/radial_mesh.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial - 1000 Epochs/utils/radial_mesh.py",
+    "bytes": 8505,
+    "sha256": "e4f4259096f88a8618e8ffa5faf072abc030cce6a6ce44d9ad30dcca11eb9c2c"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial - 1000 Epochs/utils/train_eval.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial - 1000 Epochs/utils/train_eval.py",
+    "bytes": 3773,
+    "sha256": "297d508051e299afceb889b6b678dde31ec66c6285a446f20264236dbf29cfb8"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial - 1000 Epochs/models/conv/feastconv.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial - 1000 Epochs/models/conv/feastconv.py",
+    "bytes": 4370,
+    "sha256": "2ef3c5ed11a2c90e66b47025567384000cb560b9086e9cce6982a652c990af1e"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial - 1000 Epochs/models/conv/__init__.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial - 1000 Epochs/models/conv/__init__.py",
+    "bytes": 33,
+    "sha256": "97f85da980c99028ed82073dcb14230b407e056c367a2148f292469d7783c109"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial/models/networks.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial/models/networks.py",
+    "bytes": 2037,
+    "sha256": "496d14491f869f6ad37766b3f33bcf97f320637059b08685b857c70d6517f841"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial/utils/dataset.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial/utils/dataset.py",
+    "bytes": 4473,
+    "sha256": "3cd3756825b919705473e91e6dc05fda83aa689b1c92322cc1e68f5562149f1b"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial/utils/export.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial/utils/export.py",
+    "bytes": 3774,
+    "sha256": "ab218adfdd534c4a54176eec2c4df0e47c6d18123c7a46a6dd7f8ba6e263326b"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial/utils/radial_mesh.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial/utils/radial_mesh.py",
+    "bytes": 8505,
+    "sha256": "e4f4259096f88a8618e8ffa5faf072abc030cce6a6ce44d9ad30dcca11eb9c2c"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial/utils/train_eval.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial/utils/train_eval.py",
+    "bytes": 3773,
+    "sha256": "297d508051e299afceb889b6b678dde31ec66c6285a446f20264236dbf29cfb8"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial/models/conv/feastconv.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial/models/conv/feastconv.py",
+    "bytes": 4370,
+    "sha256": "2ef3c5ed11a2c90e66b47025567384000cb560b9086e9cce6982a652c990af1e"
+  },
+  {
+    "source": "Bilayer with hole/FeaStNet Thickness Trial/models/conv/__init__.py",
+    "destination": "research/Bilayer with hole/FeaStNet Thickness Trial/models/conv/__init__.py",
+    "bytes": 33,
+    "sha256": "97f85da980c99028ed82073dcb14230b407e056c367a2148f292469d7783c109"
+  },
+  {
+    "source": "Bilayer with hole/code/utils/mesh.py",
+    "destination": "research/Bilayer with hole/code/utils/mesh.py",
+    "bytes": 8400,
+    "sha256": "d43355e00989d2546df02493504c1eaefad4f81b1510043fdf447ec75116a999"
+  },
+  {
+    "source": "Bilayer with hole/code/utils/radial_mesh.py",
+    "destination": "research/Bilayer with hole/code/utils/radial_mesh.py",
+    "bytes": 8505,
+    "sha256": "e4f4259096f88a8618e8ffa5faf072abc030cce6a6ce44d9ad30dcca11eb9c2c"
+  },
+  {
+    "source": "Bilayer with hole/code/utils/__init__.py",
+    "destination": "research/Bilayer with hole/code/utils/__init__.py",
+    "bytes": 41,
+    "sha256": "45602416ea35d0076a1cae3a75e4b61f6cf286db0a00fc8ff86a87493507df40"
+  },
+  {
+    "source": "Bilayer details/utils/analysis.py",
+    "destination": "research/Bilayer details/utils/analysis.py",
+    "bytes": 19150,
+    "sha256": "d7cd3bda3b4e37f63f2b282ce7a874d2b7981412a8a36337ed45af7f770846a4"
+  },
+  {
+    "source": "Bilayer details/utils/dataset.py",
+    "destination": "research/Bilayer details/utils/dataset.py",
+    "bytes": 2121,
+    "sha256": "dad2d089be732d83bb3f5a924d9901d224deac8257587b67c1c35f385889f96e"
+  },
+  {
+    "source": "Bilayer details/utils/leaflets.py",
+    "destination": "research/Bilayer details/utils/leaflets.py",
+    "bytes": 4462,
+    "sha256": "830c48f00ddd7ef01c9cfe4ec0a9c973fee902d2189f679a90a616a168f5269f"
+  },
+  {
+    "source": "Bilayer details/utils/__init__.py",
+    "destination": "research/Bilayer details/utils/__init__.py",
+    "bytes": 26,
+    "sha256": "14fc95fa9ac82ce5b15a2bb8327dfe5bada811a6a75b49853ee919528364aea2"
+  }
+]

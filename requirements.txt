@@ -1,0 +1,8 @@
+# Direct analysis dependencies inferred from the source imports.
+# This is not a resolved or clean-install-tested lockfile.
+MDAnalysis
+numpy
+scipy
+matplotlib
+Pillow
+h5py

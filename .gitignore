@@ -1,0 +1,34 @@
+# Local environments, credentials and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.env
+.env.*
+!.env.example
+# Research data and generated artifacts
+**/data/
+**/inputs/
+**/results/
+**/outputs/
+**/smoke_results/
+**/outputs_*/
+**/saved_models/
+*.xtc
+*.trr
+*.tpr
+*.gro
+*.edr
+*.cpt
+*.h5
+*.hdf5
+*.npz
+*.npy
+*.ply
+*.pt
+*.pth
+*.zip
+*.gz
+*.log

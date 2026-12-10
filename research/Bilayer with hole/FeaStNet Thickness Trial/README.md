@@ -1,0 +1,46 @@
+# FeaStNet thickness trial
+
+**475 equilibration frames** from Step 6.2 frame 30 through Step 6.6. The split used 279 training, 65 validation, 79 test, and 52 gap frames. The test blocks come from the same MD trajectory.
+
+The encoder reads the whole-vesicle mesh with the 50-node pore. The target is one half-thickness per intact frame, calculated as half the difference between the mean outer and inner PO4 radii. Training-set statistics standardize the target for z₁. The decoder uses both latent values and the supplied mesh connectivity to reconstruct lipid coordinates.
+
+## Held-out half-thickness
+
+| Model | Selected epoch | Epochs run | RMSE (nm) | MAE (nm) | R² |
+|---|---:|---:|---:|---:|---:|
+| Thickness only | 9 | 45 | 0.01226 | 0.01052 | 0.9865 |
+| Thickness and reconstruction | 42 | 45 | 0.01456 | 0.01106 | 0.9810 |
+
+The training-mean baseline has RMSE **0.11621 nm**. Measuring the input pore mesh directly gives RMSE **0.00689 nm**.
+
+## Convergence
+
+| Model | Training objective, first → last | Validation objective, first → selected → last |
+|---|---:|---:|
+| Thickness only | 0.9755 → 0.0023 | 0.8799 → 0.0050 → 0.0091 |
+| Joint | 1.0180 → 0.2289 | 0.8731 → 0.2687 → 0.2732 |
+
+The two runs have different objectives. Compare each curve within its own run. The joint model starts from the selected thickness-only checkpoint and uses a reconstruction weight of 1.
+
+## Held-out reconstruction
+
+The position RMSE is **0.612 nm** overall and **1.383 nm** at the pore rim. The geometric screen found triangle contacts in **79 of 79** decoded meshes.
+
+Half-thickness measured on the decoded mesh has RMSE **0.06777 nm** from the intact MD target and **0.07308 nm** from the z₁ prediction. These are separate measurements. The loss supervises the latent prediction and the lipid positions.
+
+## Figures
+
+- [Training and validation learning curves](outputs/figures/learning_curves.png)
+- [Joint loss components](outputs/figures/joint_loss_components.png)
+- [Thickness trace, parity plot, residuals, and residual histogram](outputs/figures/held_out_thickness.png)
+- [Thickness RMSE by equilibration stage](outputs/figures/thickness_error_by_stage.png)
+- [Thickness of the decoded mesh](outputs/figures/decoded_thickness_agreement.png)
+- [Example reconstructions and position error maps](outputs/figures/reconstruction_examples.png)
+- [Position errors by mesh region](outputs/figures/reconstruction_errors.png)
+
+## Saved run files
+
+- `inputs/frame_thickness_and_splits.csv` contains all reference labels and split assignments.
+- Each model folder contains settings, per-epoch losses, best and final checkpoints, predictions, and metrics.
+- `outputs/joint/reconstructed_ply` contains the test meshes. The triangle-contact screen is in `outputs/joint/reconstruction_geometry_qc.csv`.
+- `outputs/test_metrics_by_stage.csv` contains the held-out stage results.
